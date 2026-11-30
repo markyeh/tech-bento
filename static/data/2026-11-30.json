@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T11:14:52+08:00",
+  "items": [
+    {
+      "rank": 1,
+      "source": "The Verge",
+      "originalTitle": "Jensen Huang scheduled to testify before Congress this week",
+      "translatedTitle": "NVIDIA執行長黃仁勳本週赴美作證，對中晶片銷售與間諜疑慮成焦點",
+      "summaryZh": "NVIDIA執行長黃仁勳本週將赴美國國會作證，預計將面臨議員就兩大議題的嚴格質詢。首先是NVIDIA晶片可能透過中間商走私至中國的疑慮，此舉恐規避美國出口管制。其次是他與一位名為Alice Huang的疑為中國間諜人士的關係。黃仁勳將在週二與眾議院情報與外交等委員會進行閉門會議，週四再面對參議院。NVIDIA法務長Tim Teter也將出席眾議院相關聽證。此事件凸顯美國對關鍵AI晶片技術流向中國的持續關注。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "publishedAt": "2026-11-29T21:43:48.000Z",
+      "score": 85,
+      "tags": [
+        "AI",
+        "NVIDIA"
+      ]
+    },
+    {
+      "rank": 2,
+      "source": "Hacker News",
+      "originalTitle": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "translatedTitle": "研究突破：AI文字生成速度飆升7.5倍，不影響產出品質",
+      "summaryZh": "一項最新研究發表驚人成果，成功將AI文字生成速度最高提升達7.5倍。這項創新優化技術的關鍵在於，它能在不改變任何最終產出內容的前提下，大幅加速大型語言模型的推論（Inference）過程。這意味著未來使用者將能體驗到更即時、反應更快的AI服務，同時也有助於降低運算成本與資源消耗，為AI應用的普及帶來顯著效益。這項突破為AI模型運作效率樹立了新標竿。",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "publishedAt": "2026-11-30T01:08:47.000Z",
+      "score": 50,
+      "tags": [
+        "AI",
+        "效能優化"
+      ]
+    },
+    {
+      "rank": 3,
+      "source": "The Verge",
+      "originalTitle": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "translatedTitle": "Lip Critic新專輯《Theft World》：電音龐克爆裂聽覺震撼",
+      "summaryZh": "「The Verge」音樂評論推薦 Lip Critic 專輯《Theft World》，形容其為一場電音龐克的聽覺震撼。該專輯延續其 2024 年作品《Hex Dealer》的風格，融合舞曲、硬核噪音與嘻哈元素。相較於《Hex Dealer》的零散拼湊感，《Theft World》雖維持強烈且多元的聲響，卻更顯連貫與精煉，如同一個雖令人不安卻更具整體感的音樂拼貼。評論指出《Theft World》成功地將看似不相干的元素巧妙結合，創造出獨特的音樂體驗。",
+      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "publishedAt": "2026-11-29T21:01:01.000Z",
+      "score": 50,
+      "tags": [
+        "音樂",
+        "專輯評論",
+        "電音",
+        "龐克"
+      ]
+    },
+    {
+      "rank": 4,
+      "source": "The Verge",
+      "originalTitle": "RuneScape breached, dev says change your password ASAP",
+      "translatedTitle": "RuneScape 驚傳資安外洩，Jagex 呼籲玩家立即更新密碼",
+      "summaryZh": "遊戲開發商 Jagex 旗下熱門遊戲 RuneScape 與 Old School RuneScape，日前因偵測到未經授權存取而導致服務一度中斷。Jagex 隨後證實發生資安外洩事件，數百萬玩家的電子郵件信箱已遭曝光， hashed 密碼及雙重認證資訊亦可能受影響。儘管服務已恢復，Jagex 強烈建議所有玩家「立即更改密碼」，並強調即使 hashed 密碼難以破解，仍應採取預防措施。此外，原有的第三方雙重認證應用程式已暫時停用，玩家登入時需改用電子郵件驗證。",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "publishedAt": "2026-11-29T20:02:26.000Z",
+      "score": 49,
+      "tags": [
+        "資安",
+        "個資外洩",
+        "Jagex",
+        "RuneScape"
+      ]
+    },
+    {
+      "rank": 5,
+      "source": "Hacker News",
+      "originalTitle": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "translatedTitle": "聯邦追查近10億美元NVIDIA晶片與伺服器走私中國案",
+      "summaryZh": "美國聯邦當局近日公布四起重大調查案件，追查總值高達9.74億美元的NVIDIA高階AI晶片及相關伺服器，遭循非法途徑走私至中國。此類案件凸顯美國在實施晶片出口管制上面臨的挑戰，顯示部分業者正積極規避華府對中國高階AI運算硬體的輸出禁令，將關鍵戰略物資轉運至中國市場。",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "publishedAt": "2026-11-29T18:28:11.000Z",
+      "score": 48,
+      "tags": [
+        "AI",
+        "NVIDIA"
+      ]
+    }
+  ]
+}
