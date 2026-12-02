@@ -1,81 +1,87 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T18:30:19+08:00",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T01:21:21+08:00",
   "items": [
     {
       "rank": 1,
-      "source": "Ars Technica",
-      "originalTitle": "Amazon takes another shot at productivity software, this time with AI agents",
-      "translatedTitle": "Amazon 藉 AI 代理人重返生產力軟體市場",
-      "summaryZh": "Amazon 近期再度進軍生產力軟體市場，這次主打具備 AI 代理人功能。這些 AI 代理人能協助使用者編輯文件、試算表及簡報，並在其中留下評論，大幅提升工作效率。",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "publishedAt": "2026-11-30T20:13:36.000Z",
-      "score": 64,
+      "source": "MIT Technology Review",
+      "originalTitle": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "translatedTitle": "NVIDIA 執行長黃仁勳首度坦承晶片遭走私至中國",
+      "summaryZh": "過去 NVIDIA 多次否認其高效能晶片遭非法轉運至中國市場，但在最新動態中，執行長黃仁勳首度公開坦承確有晶片遭走私的情況。這項消息引發外界對於美國出口管制成效與科技供應鏈漏洞的進一步關注。",
+      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "publishedAt": "2026-12-02T13:10:00.000Z",
+      "score": 76,
       "tags": [
-        "AI",
-        "Amazon"
+        "NVIDIA",
+        "黃仁勳",
+        "晶片走私",
+        "人工智慧",
+        "美國出口管制"
       ]
     },
     {
       "rank": 2,
-      "source": "Ars Technica",
-      "originalTitle": "OpenAI says Apple is trying to crush its hardware ambitions",
-      "translatedTitle": "OpenAI 指控蘋果試圖扼殺其硬體發展野心",
-      "summaryZh": "OpenAI 與 Apple 過去在人工智慧領域有所合作，但隨著雙方各自的硬體佈局日益清晰，兩者關係正從夥伴轉變為競爭對手。OpenAI 近日更公開指控 Apple 試圖打壓其硬體發展野心，意圖阻礙其在硬體市場的拓展。這項指控凸顯了兩大科技巨頭在硬體領域潛在的激烈競爭，尤其在 AI 整合至裝置的趨勢下，各方都在搶佔先機。",
-      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-      "publishedAt": "2026-11-30T14:40:03.000Z",
-      "score": 60,
+      "source": "The Verge",
+      "originalTitle": "The tech that defined 2026, according to Verge Staff",
+      "translatedTitle": "外媒回顧 2026 代表性科技：從 AI 實際落地到自動駕駛的關鍵一年",
+      "summaryZh": "外媒 The Verge 團隊回顧 2026 年的科技發展，形容這是「真正有所作為」的一年。面對記憶體供應危機、AI 代理程式編碼、自動駕駛車輛以及晶片相關爭議等重大議題，編輯團隊透過交叉辯論與評比，選出今年最具代表性的關鍵科技，引發熱烈討論。",
+      "url": "https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff",
+      "publishedAt": "2026-12-02T15:30:00.000Z",
+      "score": 74,
       "tags": [
         "AI",
-        "硬體"
+        "自動駕駛",
+        "科技趨勢",
+        "The Verge"
       ]
     },
     {
       "rank": 3,
-      "source": "Ars Technica",
-      "originalTitle": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
-      "translatedTitle": "NVIDIA在黃仁勳國會質詢前 受壓公開川普對話紀錄",
-      "summaryZh": "NVIDIA執行長黃仁勳將赴美國國會接受質詢，各界關注NVIDIA是否為自身商業利益而損及美國國安。國會議員特別質疑NVIDIA對中業務，甚至有情報外洩疑慮。此外，黃仁勳與前總統川普的關係也成焦點，國會要求NVIDIA公開兩人對話紀錄。此舉顯示NVIDIA正承受華府龐大壓力，如何在商業發展與國家安全間取得平衡，成為其重要課題。",
-      "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
-      "publishedAt": "2026-11-30T18:28:09.000Z",
-      "score": 55,
+      "source": "The Verge",
+      "originalTitle": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "translatedTitle": "Meta 出重拳！Instagram 封殺未標註的逼真 AI 內容推薦",
+      "summaryZh": "Meta 宣布針對 Instagram 與 Facebook 祭出全新規範，擴大 AI 內容標示要求。未來只要是逼真的 AI 生成圖片、影片或音訊，創作者都必須清楚標註。若偵測到未標註的擬真 AI 內容，不僅會收到通知，更會直接取消其在推薦內容中曝光的資格。此舉旨在打擊日益猖獗的 AI 網紅、抄襲內容與深度偽造（Deepfake）假訊息。",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "score": 67,
       "tags": [
+        "Instagram",
+        "Meta",
         "AI",
-        "NVIDIA",
-        "美國國會",
-        "地緣政治"
+        "社群媒體"
       ]
     },
     {
       "rank": 4,
-      "source": "Ars Technica",
-      "originalTitle": "China’s new export rules may block US access to robotics hardware",
-      "translatedTitle": "中國新出口規定恐衝擊美國機器人產業硬體供應鏈",
-      "summaryZh": "中國近期實施新的出口管制規定，預期將大幅限制美國企業取得關鍵的機器人硬體。目前包含 Tesla 在內的許多美國公司，仍高度依賴中國的機器人產業供應鏈。這項新政策恐對美國機器人製造及相關科技發展造成嚴重衝擊，加劇美中兩國在科技領域的供應鏈挑戰。",
-      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "publishedAt": "2026-11-30T22:07:30.000Z",
-      "score": 54,
+      "source": "The Verge",
+      "originalTitle": "The Kindle Scribe will clean up your handwriting with a new update",
+      "translatedTitle": "Amazon 釋出 Kindle Scribe 大型更新，加入筆跡優化與全新介面",
+      "summaryZh": "Amazon 針對 11 吋 Kindle Scribe 推出重大軟體更新，最大亮點是加入筆跡優化功能，能將凌亂的手寫字整理得更容易閱讀。此外，本次更新也重新設計了導航介面，新增左側快捷側邊欄，方便用戶快速切換首頁、圖書館、工作區與雲端硬碟等常用功能，並支援從螢幕底部往上滑動的手勢操作來退出專案，提升整體操作體驗。",
+      "url": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
+      "publishedAt": "2026-12-02T14:00:00.000Z",
+      "score": 65,
       "tags": [
-        "機器人",
-        "供應鏈",
-        "美中關係",
-        "出口管制"
+        "Amazon",
+        "Kindle Scribe",
+        "電子書閱讀器",
+        "軟體更新"
       ]
     },
     {
       "rank": 5,
-      "source": "Ars Technica",
-      "originalTitle": "Apple launches its first (RED) products in three years",
-      "translatedTitle": "Apple 睽違三年再推 (RED) 系列產品",
-      "summaryZh": "Apple 宣布睽違三年再次推出 (RED) 系列產品。這些商品選在世界 AIDS 日回歸，象徵 Apple 持續透過 (RED) 合作，支持全球對抗 AIDS 疫情的努力。",
-      "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-      "publishedAt": "2026-11-30T21:27:12.000Z",
-      "score": 53,
+      "source": "The Verge",
+      "originalTitle": "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
+      "translatedTitle": "Algoriddim djay Pro 6 推出 TrackSense AI 功能，讓自動化混音更輕鬆",
+      "summaryZh": "知名 DJ 軟體 Algoriddim djay Pro 6 迎來重大更新，加入多項 AI 驅動的全新功能，其中核心亮點為 TrackSense 技術。該功能可針對本機儲存或透過 Apple Music、Spotify 等串流平台播放的音樂進行深度分析，精準辨識主歌、副歌、drop 等段落。所有的分析運算皆於裝置端本機執行，不需依賴雲端。此外，全新的 Magic Cue Points 功能會自動偵測曲目中的關鍵時刻並設定導引點，讓 DJ 無需手動標記即可快速跳轉段落，大幅降低混音門檻。",
+      "url": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
+      "publishedAt": "2026-12-02T15:40:16.000Z",
+      "score": 64,
       "tags": [
-        "Apple",
-        "(RED)",
-        "產品",
-        "公益"
+        "AI",
+        "Algoriddim",
+        "djay Pro",
+        "串流音樂",
+        "DJ"
       ]
     }
   ]
