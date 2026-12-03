@@ -1,87 +1,88 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T01:21:21+08:00",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T05:26:32+08:00",
   "items": [
     {
       "rank": 1,
-      "source": "MIT Technology Review",
-      "originalTitle": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-      "translatedTitle": "NVIDIA 執行長黃仁勳首度坦承晶片遭走私至中國",
-      "summaryZh": "過去 NVIDIA 多次否認其高效能晶片遭非法轉運至中國市場，但在最新動態中，執行長黃仁勳首度公開坦承確有晶片遭走私的情況。這項消息引發外界對於美國出口管制成效與科技供應鏈漏洞的進一步關注。",
-      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-      "publishedAt": "2026-12-02T13:10:00.000Z",
-      "score": 76,
+      "source": "The Verge",
+      "originalTitle": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "translatedTitle": "OpenAI 因 AI 資料中心耗能加劇氣候變遷，遭人權團體向聯合國提出申訴",
+      "summaryZh": "國際人權團體近日向聯合國人權理事會對 OpenAI 提出正式申訴，指控其未能妥善防範耗能巨大的 AI 資料中心對氣候變遷造成的負面影響，進而侵害人權。申訴指出，OpenAI 未能採取足夠措施減緩其服務帶來的氣候衝擊，且該公司計畫在十年底前擴增資料中心容量，屆時產生的碳排量恐相當於愛爾蘭與挪威一年的總和，恐進一步加劇全球氣候災難。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "publishedAt": "2026-12-03T20:22:46.000Z",
+      "score": 81,
       "tags": [
-        "NVIDIA",
-        "黃仁勳",
-        "晶片走私",
-        "人工智慧",
-        "美國出口管制"
+        "OpenAI",
+        "AI",
+        "氣候變遷",
+        "資料中心",
+        "聯合國"
       ]
     },
     {
       "rank": 2,
       "source": "The Verge",
-      "originalTitle": "The tech that defined 2026, according to Verge Staff",
-      "translatedTitle": "外媒回顧 2026 代表性科技：從 AI 實際落地到自動駕駛的關鍵一年",
-      "summaryZh": "外媒 The Verge 團隊回顧 2026 年的科技發展，形容這是「真正有所作為」的一年。面對記憶體供應危機、AI 代理程式編碼、自動駕駛車輛以及晶片相關爭議等重大議題，編輯團隊透過交叉辯論與評比，選出今年最具代表性的關鍵科技，引發熱烈討論。",
-      "url": "https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff",
-      "publishedAt": "2026-12-02T15:30:00.000Z",
-      "score": 74,
+      "originalTitle": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "translatedTitle": "Google 推出全新 AI 遊戲創作工具 Pillowfort，主打人機協同開發",
+      "summaryZh": "Google 發表名為 Pillowfort 的實驗性 AI 遊戲開發工具，搭載 Gemini 4 模型系列，旨在實現人機協同創作。該工具支援 2D 與 3D 遊戲的建立、疊代與發布，開發者可透過概念問答或上傳自製美術素材來啟動專案。目前已吸引 Ustwo 與 Plai 等工作室搶先試用並打造遊戲。",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "score": 77,
       "tags": [
+        "Google",
+        "Gemini",
         "AI",
-        "自動駕駛",
-        "科技趨勢",
-        "The Verge"
+        "遊戲開發"
       ]
     },
     {
       "rank": 3,
-      "source": "The Verge",
-      "originalTitle": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "translatedTitle": "Meta 出重拳！Instagram 封殺未標註的逼真 AI 內容推薦",
-      "summaryZh": "Meta 宣布針對 Instagram 與 Facebook 祭出全新規範，擴大 AI 內容標示要求。未來只要是逼真的 AI 生成圖片、影片或音訊，創作者都必須清楚標註。若偵測到未標註的擬真 AI 內容，不僅會收到通知，更會直接取消其在推薦內容中曝光的資格。此舉旨在打擊日益猖獗的 AI 網紅、抄襲內容與深度偽造（Deepfake）假訊息。",
-      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "source": "Ars Technica",
+      "originalTitle": "Google gives Googlebook OS some much-needed attention in big December update",
+      "translatedTitle": "Google 釋出 Googlebook OS 十2月重大更新，改善虛擬桌面與檔案管理",
+      "summaryZh": "Google 針對旗下全新的筆電作業系統 Googlebook OS 推出 12 月大型更新，主要針對使用者長期反饋的痛點進行優化。此次更新涵蓋了虛擬桌面功能的改進以及更順暢的檔案管理體驗，大幅提升整體系統的易用性與操作效率。",
+      "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+      "publishedAt": "2026-12-03T20:01:42.000Z",
       "score": 67,
       "tags": [
-        "Instagram",
-        "Meta",
-        "AI",
-        "社群媒體"
+        "Google",
+        "Googlebook OS",
+        "作業系統",
+        "筆電"
       ]
     },
     {
       "rank": 4,
       "source": "The Verge",
-      "originalTitle": "The Kindle Scribe will clean up your handwriting with a new update",
-      "translatedTitle": "Amazon 釋出 Kindle Scribe 大型更新，加入筆跡優化與全新介面",
-      "summaryZh": "Amazon 針對 11 吋 Kindle Scribe 推出重大軟體更新，最大亮點是加入筆跡優化功能，能將凌亂的手寫字整理得更容易閱讀。此外，本次更新也重新設計了導航介面，新增左側快捷側邊欄，方便用戶快速切換首頁、圖書館、工作區與雲端硬碟等常用功能，並支援從螢幕底部往上滑動的手勢操作來退出專案，提升整體操作體驗。",
-      "url": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
-      "publishedAt": "2026-12-02T14:00:00.000Z",
-      "score": 65,
+      "originalTitle": "LinkedIn still has a ton of AI posts",
+      "translatedTitle": "LinkedIn AI 垃圾貼文不減反增！偵測公司數據顯示 7 月占比高達 42%",
+      "summaryZh": "根據 AI 內容偵測公司 GPTZero 的數據顯示，即便 LinkedIn 於今年 5 月祭出政策，旨在降低平台上的低品質 AI 生成內容能見度，但站內完全由 AI 撰寫的貼文比例仍從 3 月的 30% 攀升至 7 月的 42%。這顯示出這類缺乏獨特觀點與實質內容的「AI 垃圾貼文」在該求職社群平台上依然猖獗。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "publishedAt": "2026-12-03T17:30:05.000Z",
+      "score": 66,
       "tags": [
-        "Amazon",
-        "Kindle Scribe",
-        "電子書閱讀器",
-        "軟體更新"
+        "LinkedIn",
+        "GPTZero",
+        "AI",
+        "人工智慧",
+        "社群媒體"
       ]
     },
     {
       "rank": 5,
       "source": "The Verge",
-      "originalTitle": "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
-      "translatedTitle": "Algoriddim djay Pro 6 推出 TrackSense AI 功能，讓自動化混音更輕鬆",
-      "summaryZh": "知名 DJ 軟體 Algoriddim djay Pro 6 迎來重大更新，加入多項 AI 驅動的全新功能，其中核心亮點為 TrackSense 技術。該功能可針對本機儲存或透過 Apple Music、Spotify 等串流平台播放的音樂進行深度分析，精準辨識主歌、副歌、drop 等段落。所有的分析運算皆於裝置端本機執行，不需依賴雲端。此外，全新的 Magic Cue Points 功能會自動偵測曲目中的關鍵時刻並設定導引點，讓 DJ 無需手動標記即可快速跳轉段落，大幅降低混音門檻。",
-      "url": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
-      "publishedAt": "2026-12-02T15:40:16.000Z",
-      "score": 64,
+      "originalTitle": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "translatedTitle": "亞馬遜全面下架未審查 AI 兒童玩具，防範安全漏洞",
+      "summaryZh": "由於研究發現部分具備人工智慧功能的兒童玩具缺乏足夠的安全防護機制，甚至曾教導孩童關於綑綁與尋找刀械等不當內容，亞馬遜近日已開始強力清查並下架相關產品。美國消費者研究機構指出，亞馬遜正積極移除多款未經審查的 AI 聊天機器人玩具。未來，所有賣家在平台上架 AI 玩具前，必須先主動取得亞馬遜的官方核准，以確保兒童互動安全。",
+      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "publishedAt": "2026-12-03T16:24:27.000Z",
+      "score": 63,
       "tags": [
-        "AI",
-        "Algoriddim",
-        "djay Pro",
-        "串流音樂",
-        "DJ"
+        "Amazon",
+        "AI玩具",
+        "資安防護",
+        "兒童安全",
+        "人工智慧"
       ]
     }
   ]
