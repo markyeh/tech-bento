@@ -1,88 +1,86 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T19:03:03+08:00",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T11:31:27+08:00",
   "items": [
     {
       "rank": 1,
       "source": "The Verge",
-      "originalTitle": "9 big moments from Jensen Huang’s hearing",
-      "translatedTitle": "NVIDIA 執行長黃仁勳出席美國參議院聽證會：聚焦國安與晶片走私",
-      "summaryZh": "NVIDIA 執行長黃仁勳日前赴美國參議院銀行委員會接受約三小時的聽證會，面臨議員就國家安全及 AI 晶片走私中國等議題的嚴厲質問。此外，聽證會也針對其私人爭議進行盤問，甚至遭遇逼宮與偽證起訴的威脅。黃仁勳此前曾因醜聞短暫卸任，隨後在董事會復職，此次國會作證再度引發高度關注。",
-      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "publishedAt": "2026-12-03T21:47:18.000Z",
-      "score": 78,
+      "originalTitle": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "translatedTitle": "台積電美國亞利桑那州第五座晶圓廠動土，將導入 3 奈米先進製程",
+      "summaryZh": "台積電於美國亞利桑那州舉行第五座晶圓廠的動土典禮，美國總統川普與多位科技巨頭高層皆出席參與。此次動土標誌著台積電即將首次在美國本土生產更具效率的 3 奈米製程晶片。蘋果執行長庫克在典禮後表示，很榮幸成為台積電亞利桑那州廠的首位且最大客戶，突顯在地化先進半導體產能對美國科技產業的重要性。",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "publishedAt": "2026-12-04T22:57:28.000Z",
+      "score": 107,
       "tags": [
-        "NVIDIA",
-        "黃仁勳",
-        "美國國會",
-        "AI晶片",
-        "國家安全"
+        "台積電",
+        "TSMC",
+        "半導體",
+        "3奈米",
+        "美國"
       ]
     },
     {
       "rank": 2,
-      "source": "The Verge",
-      "originalTitle": "Rumors of the encryption AI apocalypse keep coming",
-      "translatedTitle": "AI 將破解加密技術的傳聞甚囂塵上，科技巨頭急尋因應之道",
-      "summaryZh": "近期網路上頻傳人工智慧將破解現有加密技術的恐慌，引發高度關注。包含 Cloudflare 執行長在內的業界人士紛紛提出警告，甚至傳出比特幣等加密貨幣恐將面臨威脅。日前因 Anthropic 尚未公開的研究報告引發恐慌，隨後雖證實未立即造成災難，但包含 Anthropic、OpenAI、Cloudflare 等科技巨頭已意識到事態嚴重，呼籲必須盡快升級更高階的加密標準，以防範 AI 帶來的資安危機。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "publishedAt": "2026-12-03T22:59:14.000Z",
-      "score": 72,
+      "source": "Hacker News",
+      "originalTitle": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "translatedTitle": "OpenAI 研究論文指出：平滑四維龐加萊猜想已被推翻",
+      "summaryZh": "OpenAI 近期發布最新數學預印本論文，宣稱已成功推翻長期以來數學界的「平滑四維龐加萊猜想」。這項突破性研究利用高維幾何與代數拓撲工具，在數學理論領域投下震撼彈，引發全球科技與數學社群的高度關注與熱烈討論。",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "publishedAt": "2026-12-05T01:56:13.000Z",
+      "score": 64,
       "tags": [
-        "AI",
         "OpenAI",
-        "Anthropic",
-        "Cloudflare",
-        "資訊安全",
-        "加密技術"
+        "數學",
+        "拓撲學",
+        "研究突破"
       ]
     },
     {
       "rank": 3,
-      "source": "The Verge",
-      "originalTitle": "Silicon Valley, is this your king?",
-      "translatedTitle": "輝達執行長黃仁勳國會聽證會表現惹議，外媒質疑其領導能力與晶片流向管控",
-      "summaryZh": "外媒 The Verge 針對輝達執行長黃仁勳在參議院銀行委員會聽證會上的表現進行強烈批判。過去被 AI 業界捧為不可或缺的天才與供應鏈談判專家的黃仁勳，在聽證會上卻對自己一手創辦公司的許多事務一問三不知，甚至爆出管理醜聞與爭議。報導質疑，面對晶片最終流向等關鍵問題，他以忙碌為由無法掌握，引發外界對輝達領導層及營運透明度的質疑。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "publishedAt": "2026-12-03T23:15:00.000Z",
-      "score": 69,
+      "source": "Hacker News",
+      "originalTitle": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "translatedTitle": "OpenAI 發表數學論文：探討奇異四維球面與推翻平滑龐加萊猜想",
+      "summaryZh": "OpenAI 近期釋出最新數學預印本論文，內容聚焦於利用科瓦諾夫同調（Khovanov homology）偵測奇異四維球面（exotic four-spheres），並探討平滑龐加萊猜想（smooth Poincaré conjecture）不成立的相關證明。這項研究展現了 AI 在高階數學領域的深入探索與重大突破。",
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "publishedAt": "2026-12-05T01:08:51.000Z",
+      "score": 64,
       "tags": [
-        "NVIDIA",
-        "黃仁勳",
-        "美國國會",
-        "AI 產業"
+        "OpenAI",
+        "人工智慧",
+        "數學",
+        "學術研究"
       ]
     },
     {
       "rank": 4,
-      "source": "MIT Technology Review",
-      "originalTitle": "Here’s how AI is hijacking the drug industry from the inside",
-      "translatedTitle": "AI 如何從內部顛覆製藥產業",
-      "summaryZh": "根據《MIT Technology Review》報導，前沿 AI 實驗室 Anthropic 正逐漸深入並影響傳統製藥產業的運作模式。執行長 Dario Amodei 的動向與技術發展顯示，人工智慧不僅是輔助工具，更在藥物研發過程中扮演主導角色，為生技醫療領域帶來結構性的變革。",
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "publishedAt": "2026-12-04T10:00:00.000Z",
-      "score": 68,
+      "source": "Hacker News",
+      "originalTitle": "My OpenAI Dot made a discovery without me asking",
+      "translatedTitle": "OpenAI Dot 展現自主探索能力，未經提示即有驚人發現",
+      "summaryZh": "根據 Hacker News 上的討論指出，有使用者分享其使用的 OpenAI Dot 裝置在未經人工主動提示或詢問的情況下，自主做出了一項新發現。這顯示出人工智慧在主動性與自主探索能力上可能有了新的進展，引發了社群對於 AI 互動模式轉變的高度關注與討論。",
+      "url": "https://echo.ls/dots-cwc/",
+      "publishedAt": "2026-12-05T00:32:42.000Z",
+      "score": 63,
       "tags": [
-        "AI",
-        "Anthropic",
-        "生技醫療",
-        "藥物研發"
+        "OpenAI",
+        "人工智慧",
+        "科技趨勢"
       ]
     },
     {
       "rank": 5,
       "source": "The Verge",
-      "originalTitle": "Congress to Jensen: Seriously?",
-      "translatedTitle": "NVIDIA 執行長黃仁勳出席美國參議院聽證會：坦言須更謹慎看待企業影響力",
-      "summaryZh": "NVIDIA 執行長黃仁勳近日出席美國參議院銀行委員會聽證會，這也是他被爆出與疑似中國間諜有染後的首次公開露面。黃仁勳在會中展現低姿態，向議員們回顧 NVIDIA 早期以開發遊戲顯示晶片起家的歷程，並感嘆如今公司成為全球市值最高企業之一的轉變。他坦言，現在深刻體悟到自己必須更加謹慎。",
-      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-      "publishedAt": "2026-12-03T21:36:56.000Z",
-      "score": 68,
+      "originalTitle": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "translatedTitle": "川普對 NVIDIA 執行長黃仁勳態度反覆？最新發言力挺「並無不法」",
+      "summaryZh": "NVIDIA 執行長黃仁勳日前出席參議院銀行委員會接受為期兩日的質詢，引發關注。美國總統川普在聽證會結束後表示，他認為並未看到任何犯罪情事，暫時力挺黃仁勳。不過就在前一天，川普受訪時才稱支持共和黨人依意願對黃仁勳進行質疑以求真相，態度一度引發外界揣測是否生變。目前川普對此案仍維持關注，強調希望真相大白。",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "publishedAt": "2026-12-04T18:45:03.000Z",
+      "score": 62,
       "tags": [
         "NVIDIA",
         "黃仁勳",
-        "美國國會",
-        "人工智慧"
+        "川普",
+        "美國政經",
+        "AI晶片"
       ]
     }
   ]
