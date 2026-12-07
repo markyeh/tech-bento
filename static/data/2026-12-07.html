@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tech-bento - 2026/12/06</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", sans-serif; background: #f5f5f5; color: #333; line-height: 1.6; }
+    .container { max-width: 920px; margin: 0 auto; padding: 24px; }
+    .header { padding: 24px 0; border-bottom: 1px solid #ddd; margin-bottom: 24px; }
+    h1 { font-size: 2rem; margin-bottom: 8px; }
+    .date-info { color: #999; font-size: 0.95rem; }
+    .news-list { display: grid; gap: 14px; }
+    .news-card { display: grid; grid-template-columns: 76px 1fr; gap: 20px; padding: 20px; background: white; border: 1px solid #e0e0e0; border-radius: 8px; }
+    .rank { font-size: 1.8rem; font-weight: 800; color: #ff6b6b; line-height: 1; }
+    .content { min-width: 0; }
+    h2 { font-size: 1.3rem; margin-bottom: 12px; line-height: 1.3; }
+    .content p { margin: 12px 0; color: #666; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+    .tags span { padding: 4px 9px; background: #f0f0f0; color: #ff6b6b; border-radius: 999px; font-size: 0.85rem; font-weight: 700; }
+    .meta { display: flex; flex-wrap: wrap; gap: 18px; margin: 12px 0; font-size: 0.9rem; color: #999; }
+    .read-link { display: inline-block; margin-top: 12px; padding: 8px 16px; background: #ff6b6b; color: white; text-decoration: none; border-radius: 6px; font-weight: 700; }
+    .read-link:hover { background: #ff5252; }
+    @media (max-width: 640px) {
+      .container { padding: 16px; }
+      .news-card { grid-template-columns: 1fr; gap: 12px; padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>tech-bento</h1>
+      <div class="date-info">2026/12/06 - Top 5 科技新聞</div>
+    </div>
+    <section class="news-list">
+      
+    <article class="news-card">
+      <div class="rank">#1</div>
+      <div class="content">
+        <h2>模組化筆電 Framework Laptop 12 亮相，搭配 Linux 系統更具玩心</h2>
+        <p>模組化筆電品牌 Framework 推出新版 Framework Laptop 12，這款 12 吋可翻轉筆電主打高維修性與擴充性，並升級搭載 Intel Wildcat Lake 處理器以提升續航力，同時提供背光鍵盤與指紋辨識等選配。雖然硬體設計依舊討喜且充滿特色，但若改用 Linux 系統，能避開 Windows 11 的微軟服務推銷，為使用者帶來更純粹且有趣的極客體驗。</p>
+        <div class="tags"><span>Framework</span><span>Linux</span><span>Intel</span><span>筆電</span><span>Windows</span></div>
+        <div class="meta">
+          <span>來源：The Verge</span>
+          <span>發布時間：2026/12/06 22:00</span>
+        </div>
+        <a class="read-link" href="https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#2</div>
+      <div class="content">
+        <h2>蘋果傳出正為 AI 代理打造專屬 App Store</h2>
+        <p>蘋果正積極將 Siri 升級為具備自主能力的 AI 聊天機器人，並規劃整合第三方服務。根據外媒報導，蘋果除了可能在現有的 App Store 中增設第三方擴充功能專區外，更考慮推出全新的 AI 代理應用程式生態系，讓 Siri 能夠直接串接。這項策略有助於蘋果在維持經典 App Store 商業模式的同時，迎合 AI 時代的軟體發展趨勢。不過，業界分析認為這類較為傳統的作法，或許仍不足以讓蘋果在激烈的 AI 競賽中迎頭趕上。</p>
+        <div class="tags"><span>Apple</span><span>Siri</span><span>App Store</span><span>AI 代理</span><span>人工智慧</span></div>
+        <div class="meta">
+          <span>來源：The Verge</span>
+          <span>發布時間：2026/12/07 03:11</span>
+        </div>
+        <a class="read-link" href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#3</div>
+      <div class="content">
+        <h2>Anthropic 的 Claude 自動生成錯誤回報，卻意外消耗用戶自己的 Token</h2>
+        <p>近期社群平台傳出討論，指出 Anthropic 旗下的人工智慧助理 Claude 在協助用戶準備系統錯誤回報時，竟然會消耗用戶自己的 Token 配額。這項機制的設計引發開發者關注與討論，認為在協助除錯的同時卻要用戶自行吸收 Token 成本並不合理。</p>
+        <div class="tags"><span>Anthropic</span><span>Claude</span><span>AI</span><span>Token</span></div>
+        <div class="meta">
+          <span>來源：Hacker News</span>
+          <span>發布時間：2026/12/07 06:53</span>
+        </div>
+        <a class="read-link" href="https://twitter.com/game00dev/status/2129709935953076495" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#4</div>
+      <div class="content">
+        <h2>售價 29 美元的 Cubie A7Z 開發板成功運行主線 Linux 7.1</h2>
+        <p>售價僅 29 美元的低成本開發板 Cubie A7Z 迎來重大進展，目前已成功在主線 Linux 7.1 核心上開機運行。這款硬體搭載了雙 4 通道 ISP 與開源 NPU，吸引了許多嵌入式系統開發者的關注與討論。</p>
+        <div class="tags"><span>Linux</span><span>嵌入式系統</span><span>硬體</span></div>
+        <div class="meta">
+          <span>來源：Hacker News</span>
+          <span>發布時間：2026/12/07 05:29</span>
+        </div>
+        <a class="read-link" href="http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#5</div>
+      <div class="content">
+        <h2>Prime Video 於巴西動漫展釋出《Vought Rising》影集預告片</h2>
+        <p>影音串流平台 Prime Video 近期在巴西動漫展（CCXP Brazil）上，正式公開衍生自熱門影集《黑袍糾察隊》的前傳新作《Vought Rising》首支預告片。這部新作品將帶領觀眾深入探索華達企業與超能力者背後的黑暗歷史與權力鬥爭，預計將再度掀起粉絲的追劇熱潮。</p>
+        <div class="tags"><span>Prime Video</span><span>Vought Rising</span><span>美劇</span><span>串流影音</span><span>娛樂</span></div>
+        <div class="meta">
+          <span>來源：Ars Technica</span>
+          <span>發布時間：2026/12/07 01:29</span>
+        </div>
+        <a class="read-link" href="https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    </section>
+  </div>
+</body>
+</html>

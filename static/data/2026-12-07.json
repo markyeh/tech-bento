@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T11:06:21+08:00",
+  "items": [
+    {
+      "rank": 1,
+      "source": "The Verge",
+      "originalTitle": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "translatedTitle": "模組化筆電 Framework Laptop 12 亮相，搭配 Linux 系統更具玩心",
+      "summaryZh": "模組化筆電品牌 Framework 推出新版 Framework Laptop 12，這款 12 吋可翻轉筆電主打高維修性與擴充性，並升級搭載 Intel Wildcat Lake 處理器以提升續航力，同時提供背光鍵盤與指紋辨識等選配。雖然硬體設計依舊討喜且充滿特色，但若改用 Linux 系統，能避開 Windows 11 的微軟服務推銷，為使用者帶來更純粹且有趣的極客體驗。",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "publishedAt": "2026-12-06T14:00:00.000Z",
+      "score": 75,
+      "tags": [
+        "Framework",
+        "Linux",
+        "Intel",
+        "筆電",
+        "Windows"
+      ]
+    },
+    {
+      "rank": 2,
+      "source": "The Verge",
+      "originalTitle": "Apple could build an App Store for AI agents",
+      "translatedTitle": "蘋果傳出正為 AI 代理打造專屬 App Store",
+      "summaryZh": "蘋果正積極將 Siri 升級為具備自主能力的 AI 聊天機器人，並規劃整合第三方服務。根據外媒報導，蘋果除了可能在現有的 App Store 中增設第三方擴充功能專區外，更考慮推出全新的 AI 代理應用程式生態系，讓 Siri 能夠直接串接。這項策略有助於蘋果在維持經典 App Store 商業模式的同時，迎合 AI 時代的軟體發展趨勢。不過，業界分析認為這類較為傳統的作法，或許仍不足以讓蘋果在激烈的 AI 競賽中迎頭趕上。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "publishedAt": "2026-12-06T19:11:59.000Z",
+      "score": 68,
+      "tags": [
+        "Apple",
+        "Siri",
+        "App Store",
+        "AI 代理",
+        "人工智慧"
+      ]
+    },
+    {
+      "rank": 3,
+      "source": "Hacker News",
+      "originalTitle": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "translatedTitle": "Anthropic 的 Claude 自動生成錯誤回報，卻意外消耗用戶自己的 Token",
+      "summaryZh": "近期社群平台傳出討論，指出 Anthropic 旗下的人工智慧助理 Claude 在協助用戶準備系統錯誤回報時，竟然會消耗用戶自己的 Token 配額。這項機制的設計引發開發者關注與討論，認為在協助除錯的同時卻要用戶自行吸收 Token 成本並不合理。",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "publishedAt": "2026-12-06T22:53:09.000Z",
+      "score": 56,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI",
+        "Token"
+      ]
+    },
+    {
+      "rank": 4,
+      "source": "Hacker News",
+      "originalTitle": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+      "translatedTitle": "售價 29 美元的 Cubie A7Z 開發板成功運行主線 Linux 7.1",
+      "summaryZh": "售價僅 29 美元的低成本開發板 Cubie A7Z 迎來重大進展，目前已成功在主線 Linux 7.1 核心上開機運行。這款硬體搭載了雙 4 通道 ISP 與開源 NPU，吸引了許多嵌入式系統開發者的關注與討論。",
+      "url": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+      "publishedAt": "2026-12-06T21:29:40.000Z",
+      "score": 46,
+      "tags": [
+        "Linux",
+        "嵌入式系統",
+        "硬體"
+      ]
+    },
+    {
+      "rank": 5,
+      "source": "Ars Technica",
+      "originalTitle": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "translatedTitle": "Prime Video 於巴西動漫展釋出《Vought Rising》影集預告片",
+      "summaryZh": "影音串流平台 Prime Video 近期在巴西動漫展（CCXP Brazil）上，正式公開衍生自熱門影集《黑袍糾察隊》的前傳新作《Vought Rising》首支預告片。這部新作品將帶領觀眾深入探索華達企業與超能力者背後的黑暗歷史與權力鬥爭，預計將再度掀起粉絲的追劇熱潮。",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "publishedAt": "2026-12-06T17:29:12.000Z",
+      "score": 46,
+      "tags": [
+        "Prime Video",
+        "Vought Rising",
+        "美劇",
+        "串流影音",
+        "娛樂"
+      ]
+    }
+  ]
+}

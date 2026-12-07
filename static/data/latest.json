@@ -1,88 +1,87 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T11:04:28+08:00",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T11:06:21+08:00",
   "items": [
     {
       "rank": 1,
       "source": "The Verge",
-      "originalTitle": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "translatedTitle": "OpenAI 與 Anthropic 發現網路密碼學底層漏洞，已通報美國政府",
-      "summaryZh": "AI 巨頭 OpenAI 與 Anthropic 發布聯合聲明指出，雙方研究人員在測試未發布模型時，各自發現了支撐現今網路安全的密碼學數學底層存在漏洞。兩家公司第一時間向美國政府通報，並坦承他們就是美國國安局（NSA）先前公告中所指的頂尖 AI 安全機構。這項發現也再次凸顯加速升級至後量子密碼學標準的急迫性。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "publishedAt": "2026-12-05T19:49:32.000Z",
-      "score": 87,
+      "originalTitle": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "translatedTitle": "模組化筆電 Framework Laptop 12 亮相，搭配 Linux 系統更具玩心",
+      "summaryZh": "模組化筆電品牌 Framework 推出新版 Framework Laptop 12，這款 12 吋可翻轉筆電主打高維修性與擴充性，並升級搭載 Intel Wildcat Lake 處理器以提升續航力，同時提供背光鍵盤與指紋辨識等選配。雖然硬體設計依舊討喜且充滿特色，但若改用 Linux 系統，能避開 Windows 11 的微軟服務推銷，為使用者帶來更純粹且有趣的極客體驗。",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "publishedAt": "2026-12-06T14:00:00.000Z",
+      "score": 75,
       "tags": [
-        "OpenAI",
-        "Anthropic",
-        "資安",
-        "密碼學",
-        "AI"
+        "Framework",
+        "Linux",
+        "Intel",
+        "筆電",
+        "Windows"
       ]
     },
     {
       "rank": 2,
-      "source": "Hacker News",
-      "originalTitle": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "translatedTitle": "AI 代理會從暗網購買古柯鹼嗎？Claude Coke 實驗引發討論",
-      "summaryZh": "Hacker News 近期討論了一項名為 Claude Coke 的實驗，探討當前的人工智慧代理（AI agents）是否可能透過暗網進行非法交易（如購買古柯鹼）。這項議題凸顯了隨著自主式 AI 技術不斷演進，其安全性、道德界線以及潛在濫用風險已成為科技界與資安領域備受關注的焦點。",
-      "url": "https://ghollbeck.github.io/claude-coke-blog/",
-      "publishedAt": "2026-12-06T00:06:27.000Z",
-      "score": 73,
+      "source": "The Verge",
+      "originalTitle": "Apple could build an App Store for AI agents",
+      "translatedTitle": "蘋果傳出正為 AI 代理打造專屬 App Store",
+      "summaryZh": "蘋果正積極將 Siri 升級為具備自主能力的 AI 聊天機器人，並規劃整合第三方服務。根據外媒報導，蘋果除了可能在現有的 App Store 中增設第三方擴充功能專區外，更考慮推出全新的 AI 代理應用程式生態系，讓 Siri 能夠直接串接。這項策略有助於蘋果在維持經典 App Store 商業模式的同時，迎合 AI 時代的軟體發展趨勢。不過，業界分析認為這類較為傳統的作法，或許仍不足以讓蘋果在激烈的 AI 競賽中迎頭趕上。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "publishedAt": "2026-12-06T19:11:59.000Z",
+      "score": 68,
       "tags": [
-        "AI",
-        "Claude",
-        "資安",
-        "人工智慧安全"
+        "Apple",
+        "Siri",
+        "App Store",
+        "AI 代理",
+        "人工智慧"
       ]
     },
     {
       "rank": 3,
       "source": "Hacker News",
-      "originalTitle": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "translatedTitle": "Anthropic 與 OpenAI 針對密碼學最新進展發表聯合聲明",
-      "summaryZh": "人工智慧先驅 Anthropic 與 OpenAI 罕見地發表聯合聲明，針對密碼學領域的最新技術突破表達看法。這項聲明反映出兩家公司對於資安及底層數學基礎進展的高度重視，也凸顯了當前 AI 發展與密碼學安全性之間的緊密關聯。",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "publishedAt": "2026-12-05T17:22:31.000Z",
-      "score": 70,
+      "originalTitle": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "translatedTitle": "Anthropic 的 Claude 自動生成錯誤回報，卻意外消耗用戶自己的 Token",
+      "summaryZh": "近期社群平台傳出討論，指出 Anthropic 旗下的人工智慧助理 Claude 在協助用戶準備系統錯誤回報時，竟然會消耗用戶自己的 Token 配額。這項機制的設計引發開發者關注與討論，認為在協助除錯的同時卻要用戶自行吸收 Token 成本並不合理。",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "publishedAt": "2026-12-06T22:53:09.000Z",
+      "score": 56,
       "tags": [
         "Anthropic",
-        "OpenAI",
-        "資安",
-        "密碼學",
-        "AI"
+        "Claude",
+        "AI",
+        "Token"
       ]
     },
     {
       "rank": 4,
-      "source": "The Verge",
-      "originalTitle": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "translatedTitle": "承接 Palantir 尾牙惹議，紐約布魯克林藝術空間 Pioneer Works 遭抵制道歉",
-      "summaryZh": "位於紐約布魯克林的非營利藝術空間 Pioneer Works 因承接大數據分析公司 Palantir 的耶誕派對，引發強烈反彈並被迫公開道歉。大批駐場藝術家與合作夥伴紛紛發聲抗議並取消演出，導致文學藝術節被迫取消。此外，場外抗議活動更發生保全毆打記者的衝突事件。據報導，多數員工直到活動進場佈置時才得知租場客戶為 Palantir，引發內部不滿與員工離職。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "publishedAt": "2026-12-05T22:46:47.000Z",
-      "score": 62,
+      "source": "Hacker News",
+      "originalTitle": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+      "translatedTitle": "售價 29 美元的 Cubie A7Z 開發板成功運行主線 Linux 7.1",
+      "summaryZh": "售價僅 29 美元的低成本開發板 Cubie A7Z 迎來重大進展，目前已成功在主線 Linux 7.1 核心上開機運行。這款硬體搭載了雙 4 通道 ISP 與開源 NPU，吸引了許多嵌入式系統開發者的關注與討論。",
+      "url": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+      "publishedAt": "2026-12-06T21:29:40.000Z",
+      "score": 46,
       "tags": [
-        "Palantir",
-        "Pioneer Works",
-        "AI",
-        "科技與社會"
+        "Linux",
+        "嵌入式系統",
+        "硬體"
       ]
     },
     {
       "rank": 5,
-      "source": "Hacker News",
-      "originalTitle": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "translatedTitle": "YouTube充斥偽造AI醫生影片，巴西政府向Google開罰",
-      "summaryZh": "巴西當局針對YouTube平台上流竄的大量偽造AI醫生與不實醫療影片採取行動，正式向Google開罰並要求究責。這些影片常利用人工智慧技術偽造專業醫療建議，恐對大眾健康安全構成嚴重威脅。",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-      "publishedAt": "2026-12-05T21:20:56.000Z",
-      "score": 58,
+      "source": "Ars Technica",
+      "originalTitle": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "translatedTitle": "Prime Video 於巴西動漫展釋出《Vought Rising》影集預告片",
+      "summaryZh": "影音串流平台 Prime Video 近期在巴西動漫展（CCXP Brazil）上，正式公開衍生自熱門影集《黑袍糾察隊》的前傳新作《Vought Rising》首支預告片。這部新作品將帶領觀眾深入探索華達企業與超能力者背後的黑暗歷史與權力鬥爭，預計將再度掀起粉絲的追劇熱潮。",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "publishedAt": "2026-12-06T17:29:12.000Z",
+      "score": 46,
       "tags": [
-        "Google",
-        "YouTube",
-        "AI",
-        "巴西",
-        "假訊息"
+        "Prime Video",
+        "Vought Rising",
+        "美劇",
+        "串流影音",
+        "娛樂"
       ]
     }
   ]
