@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T15:29:23+08:00",
+  "items": [
+    {
+      "rank": 1,
+      "source": "The Verge",
+      "originalTitle": "Kindle books are getting author commentaries",
+      "translatedTitle": "Amazon 推出 Kindle「Author Notes」功能，讓讀者直接閱讀作者註解與創作靈感",
+      "summaryZh": "Amazon 為 Kindle 推出全新的 Author Notes 功能，讓讀者在閱讀電子書時，可以直接查看作者對於特定章節的創作靈感、喜愛金句或幕後故事。目前該功能已在 iOS 版 Kindle App 推出測試版，預計明年拓展至 Android 平台，作者也能透過 Author Central 自行上傳內容，首波支援多本暢銷小說，但 Amazon 尚未說明是否會支援實體 Kindle 閱讀器。",
+      "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+      "publishedAt": "2026-12-07T19:58:19.000Z",
+      "score": 56,
+      "tags": [
+        "Amazon",
+        "Kindle",
+        "電子書",
+        "iOS",
+        "Android"
+      ]
+    },
+    {
+      "rank": 2,
+      "source": "Hacker News",
+      "originalTitle": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "translatedTitle": "獲得 YC S24 孵化的新創公司 Zeit AI 正在倫敦招募產品工程師",
+      "summaryZh": "受到知名新創加速器 Y Combinator S24 梯次支持的 AI 新創公司 Zeit AI，目前正在英國倫敦招募產品工程師。該職缺已在 Ashby 平台上公開，主要尋找具備相關開發能力的人才加入團隊，推動人工智慧產品的發展。",
+      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "publishedAt": "2026-12-08T07:00:38.000Z",
+      "score": 52,
+      "tags": [
+        "Zeit AI",
+        "Y Combinator",
+        "AI",
+        "職缺",
+        "新創公司"
+      ]
+    },
+    {
+      "rank": 3,
+      "source": "MIT Technology Review",
+      "originalTitle": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "translatedTitle": "OpenAI 首席科學家提出 AI 發展煞車計畫",
+      "summaryZh": "根據《MIT Technology Review》報導，OpenAI 首席科學家 Jakub Pachocki 表達了對人工智慧未來發展的憂慮，並主張必須為 AI 的快速進展設立一個停損點或緩衝機制，引發科技界對 AI 發展速度與風險控管的討論。",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "publishedAt": "2026-12-07T13:10:00.000Z",
+      "score": 51,
+      "tags": [
+        "OpenAI",
+        "AI",
+        "人工智慧",
+        "科技政策"
+      ]
+    },
+    {
+      "rank": 4,
+      "source": "MIT Technology Review",
+      "originalTitle": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "translatedTitle": "OpenAI 首席科學家警告：我們必須為 AI 發展設立停損點",
+      "summaryZh": "OpenAI 首席科學家 Jakub Pachocki 日前接受《麻省理工科技評論》訪問時表示，他對人工智慧未來的擔憂日益加深。他指出，自己最擔憂的情景是各界陷入無節制的 AI 軍備競賽。若任由技術盲目發展，恐將衍生出難以掌控的強大系統，因此呼籲業界必須為 AI 研發建立明確的煞車點與停損機制。",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "publishedAt": "2026-12-07T11:21:08.000Z",
+      "score": 49,
+      "tags": [
+        "OpenAI",
+        "人工智慧",
+        "AI 安全",
+        "科技監管"
+      ]
+    },
+    {
+      "rank": 5,
+      "source": "Ars Technica",
+      "originalTitle": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "translatedTitle": "伊朗聲稱在荷姆茲海峽附近捕獲美軍無人船",
+      "summaryZh": "伊朗官方發布照片與影片，宣稱在荷姆茲海峽附近捕獲一艘美軍 Saronic Corsair 無人水面載具。該無人船先前曾參與救援 F-16 戰機飛行員的任務，目前美方尚未對此事件做出進一步回應。",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "publishedAt": "2026-12-07T19:02:43.000Z",
+      "score": 44,
+      "tags": [
+        "軍事科技",
+        "無人船",
+        "伊朗",
+        "美國海軍"
+      ]
+    }
+  ]
+}
