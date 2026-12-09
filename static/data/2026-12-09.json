@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T14:32:07+08:00",
+  "items": [
+    {
+      "rank": 1,
+      "source": "The Verge",
+      "originalTitle": "A data center trade group set new standards for companies",
+      "translatedTitle": "資料中心聯盟公布六大新標準，AWS、Google與OpenAI等科技巨頭承諾提升營運透明度",
+      "summaryZh": "為了回應美國各地社區對資料中心造成的環境壓力與爭議，Data Center Coalition（資料中心聯盟）正式發布六大營運標準。包含 Amazon Web Services、Google、Microsoft、Meta、Anthropic、OpenAI 與 CoreWeave 等成員企業，已承諾透過提高營運透明度等方式，積極降低資料中心對當地水資源與電力系統的衝擊，以緩解來自各級政府與地方社區的壓力。",
+      "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "publishedAt": "2026-12-08T18:46:52.000Z",
+      "score": 132,
+      "tags": [
+        "資料中心",
+        "Amazon Web Services",
+        "Google",
+        "Microsoft",
+        "Meta",
+        "OpenAI",
+        "Anthropic"
+      ]
+    },
+    {
+      "rank": 2,
+      "source": "The Verge",
+      "originalTitle": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "translatedTitle": "Anthropic 更新安全政策，禁止 Claude 參與破解加密技術的研究",
+      "summaryZh": "AI 新創公司 Anthropic 宣佈更新使用政策，禁止旗下 AI 模型 Claude 被用於開發破解加密技術的新方法。此舉是由於近期研究發現其 AI 模型展現出尋找密碼學漏洞的能力。為了維護網路安全，相關防護機制將限制用戶利用 Claude 研究如攻擊標準演算法、後量子加密替代方案或設計安全通訊協定等高風險內容，以防範關鍵資安防線遭到突破。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "publishedAt": "2026-12-08T21:31:00.000Z",
+      "score": 85,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI安全",
+        "資安",
+        "密碼學"
+      ]
+    },
+    {
+      "rank": 3,
+      "source": "The Verge",
+      "originalTitle": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "translatedTitle": "美司法部起訴指控 Megaspeed 涉及違法走私 NVIDIA AI 晶片至中國",
+      "summaryZh": "美國司法部最新解封的起訴書指出，一名中國科技高管涉嫌透過新加坡企業 Megaspeed，將 NVIDIA 的高效能 AI 晶片非法轉運至中國，違反美國出口管制法規。此案為聯邦檢察官持續追查違法輸出晶片供應鏈的一部分，其中也牽涉 Super Micro 共同創辦人等相關人士，引發業界高度關注。",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "publishedAt": "2026-12-08T19:40:46.000Z",
+      "score": 70,
+      "tags": [
+        "NVIDIA",
+        "美中科技戰",
+        "AI晶片",
+        "美國司法部",
+        "半導體"
+      ]
+    },
+    {
+      "rank": 4,
+      "source": "Ars Technica",
+      "originalTitle": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "translatedTitle": "亞馬遜重啟無人外送機器人計畫，率先於德州展開派送服務",
+      "summaryZh": "亞馬遜再次推出全新的外送機器人，鎖定德州地區的消費者展開包裹派送服務。這項部署是該公司持續擴大自動化物流版圖的一部分，顯示亞馬遜正積極推進機器人與無人機等前瞻科技在日常物流的應用。",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "publishedAt": "2026-12-08T19:53:50.000Z",
+      "score": 67,
+      "tags": [
+        "Amazon",
+        "自動化",
+        "物流科技",
+        "無人車"
+      ]
+    },
+    {
+      "rank": 5,
+      "source": "Ars Technica",
+      "originalTitle": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "translatedTitle": "紐約時報控告 SpaceX，指控 Grok 即時爬取新聞內容",
+      "summaryZh": "紐約時報正式對馬斯克的 SpaceX 提起訴訟，指控其人工智慧模型 Grok 未經授權即時抓取並重組該報的獨家新聞內容。紐時在訴訟中要求銷毀所有曾使用其文章進行訓練的 Grok 模型，並強調這嚴重侵犯了智慧財產權與新聞業的權益。",
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "publishedAt": "2026-12-08T19:22:29.000Z",
+      "score": 65,
+      "tags": [
+        "AI",
+        "Grok",
+        "SpaceX",
+        "紐約時報",
+        "人工智慧"
+      ]
+    }
+  ]
+}
