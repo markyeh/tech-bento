@@ -1,89 +1,90 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T19:29:45+08:00",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T19:49:19+08:00",
   "items": [
     {
       "rank": 1,
       "source": "The Verge",
-      "originalTitle": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "translatedTitle": "蘋果 HomeView 首波大更新：支援 ChatGPT 與 Claude 等第三方 AI 助理",
-      "summaryZh": "蘋果針對智慧顯示器 HomeView 推出上市後的首個重大軟體更新版本 27.3。此次更新讓使用者能直接在 HomeView 上與 ChatGPT、Gemini 及 Claude 等第三方 AI 聊天機器人進行語音對話。當 iPhone 更新至 iOS 27.3 或更新版本時，已安裝的語音對話應用程式會自動同步顯示於 HomeView 上點擊即可使用。此外，蘋果也在主畫面新增專屬的 Siri 圖示，提供更多元的操作管道。",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "publishedAt": "2026-12-10T21:59:56.000Z",
-      "score": 93,
+      "originalTitle": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "translatedTitle": "Google 升級 SynthID 檢測器，開始支援 C2PA 中繼資料辨識 AI 生成內容",
+      "summaryZh": "Google 的 SynthID 檢測器現在除了原有的浮水印技術外，也正式支援 C2PA 內容憑證（C2PA content credentials），能更全面地辨識由 AI 生成或編輯的數位內容，並提供詳細的製作背景資訊。SynthID 過去主要用於識別經由 OpenAI、NVIDIA、Apple 等少數企業工具處理過的檔案；而 C2PA 標準則獲得 Adobe Photoshop 以及 Canon、Nikon、Sony 等相機大廠的廣泛支援，可記錄檔案的創作者、編輯工具等歷程。這次整合讓 Google 的工具能跨平台追蹤更多樣的 AI 媒體。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "publishedAt": "2026-12-11T23:13:05.000Z",
+      "score": 106,
       "tags": [
-        "Apple",
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "智慧顯示器",
-        "人工智慧"
+        "Google",
+        "AI",
+        "SynthID",
+        "C2PA",
+        "OpenAI",
+        "NVIDIA",
+        "Adobe"
       ]
     },
     {
       "rank": 2,
       "source": "MIT Technology Review",
-      "originalTitle": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "translatedTitle": "AI 快速滲透試管嬰authenticated技術，但實際成效仍存疑",
-      "summaryZh": "人工智慧正迅速導入醫療領域，現在也被科學家與醫生寄予厚望，用來改善試管嬰兒（IVF）療程。從篩檢精子、分析卵子到輔助生殖流程，相關的自動化與 AI 工具正逐漸普及。然而，儘管應用日益廣泛，目前仍缺乏足夠證據證明這些 AI 技術是否真的能有效提升治療成功率。",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "score": 84,
+      "originalTitle": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "translatedTitle": "科技早報：人工智慧切入試管嬰兒技術、NVIDIA防堵晶片走私",
+      "summaryZh": "本期 MIT Technology Review 科技早報聚焦兩大焦點。首先，人工智慧技術正快速滲透至醫療領域，甚至被應用於試管嬰兒（IVF）療程中，試圖協助不孕夫婦生育，然而其實際成效與臨床幫助仍有待證實。另一焦點則是晶片大廠 NVIDIA 針對晶片走私問題，正積極規劃並採取防範措施，以確保供應鏈與產品流向符合規範。",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "publishedAt": "2026-12-11T13:10:00.000Z",
+      "score": 77,
       "tags": [
         "AI",
+        "NVIDIA",
         "醫療科技",
-        "IVF",
-        "試管嬰兒"
+        "人工智慧",
+        "半導體"
       ]
     },
     {
       "rank": 3,
-      "source": "The Verge",
-      "originalTitle": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "translatedTitle": "為防止晶片走私，Nvidia 執行長黃仁勳表示將保留 AI 雲端系統的所有權",
-      "summaryZh": "為了防堵 AI 晶片走私漏洞，Nvidia 執行長黃仁勳在美國眾議院情報委員會的閉門聽證會書面講稿中指出，未來將對區域雲端服務供應商採取全新的合規政策，由 Nvidia 直接「保留」所供應電腦系統的所有權。此舉能確保雲端業者無法轉售不屬於自己的硬體設備，讓 Nvidia 隨時掌握每套系統的確切流向與實際使用者。",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "publishedAt": "2026-12-10T21:28:16.000Z",
-      "score": 77,
+      "source": "Hacker News",
+      "originalTitle": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "translatedTitle": "AI 發展史網站 AI Era 梳理自 1700 年代以來的關鍵時刻",
+      "summaryZh": "近期在 Hacker News 受到討論的「AI Era」網站，整理並記錄了從 1700 年起人工智慧發展的開源時間軸。該平台透過視覺化方式呈現 AI 技術的演進歷程，讓大眾能快速掌握人工智慧百年來的關鍵突破與歷史脈絡。",
+      "url": "https://eraofai.org/",
+      "publishedAt": "2026-12-12T01:34:36.000Z",
+      "score": 72,
       "tags": [
-        "Nvidia",
-        "黃仁勳",
-        "AI晶片",
-        "晶片走私",
-        "雲端運算"
+        "AI",
+        "人工智慧",
+        "科技歷史",
+        "Hacker News"
       ]
     },
     {
       "rank": 4,
       "source": "The Verge",
-      "originalTitle": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-      "translatedTitle": "《Big Walk》開發者於遊戲大獎舞台高喊「自由巴勒斯坦」並呼籲杯葛 Xbox",
-      "summaryZh": "在遊戲大獎（The Game Awards）頒獎典禮上，獨立遊戲工作室 House House 的開發者 Jake Strasser 憑藉《Big Walk》拿下「最具影響力遊戲獎」。他在發表得獎感言時公開聲援巴勒斯坦，並呼籲大眾取消 Xbox Game Pass 訂閱與杯葛微軟遊戲產品，以實際行動終結衝突。此番言論在現場及直播上引發關注。",
-      "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-      "publishedAt": "2026-12-11T02:57:18.000Z",
-      "score": 59,
+      "originalTitle": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "translatedTitle": "OpenAI 推出全新旗艦模型 GPT-6.3 Astra，具備原生影音理解能力",
+      "summaryZh": "OpenAI 正式推出全新旗艦 AI 模型 GPT-6.3 Astra，主打具備原生影音理解能力。相較於以往需先將影音轉為靜態圖片與文字逐字稿，新模型能直接處理原始音訊與動態影像，大幅提升在創意任務上的表現。GPT-6.3 Astra 不僅能精準捕捉說話者的語調變化，還能理解聲音與動作之間的關聯，展現更為流暢且直覺的多元感官互動能力。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "score": 67,
       "tags": [
-        "The Game Awards",
-        "Microsoft",
-        "Xbox",
-        "獨立遊戲"
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "人工智慧",
+        "多模態"
       ]
     },
     {
       "rank": 5,
-      "source": "The Verge",
-      "originalTitle": "Fallout season 3 streams in the summer",
-      "translatedTitle": "Amazon 熱門影集《異塵餘生》第三季預計 2027 年夏季開播",
-      "summaryZh": "Amazon 宣布旗下熱門真人影集《異塵餘生》（Fallout）第三季將於 2027 年夏季正式上線，並釋出了一支不到一分鐘的超短前導預告片。預告中展示了主要角色們在第二季結束後，將面臨全新且充滿危機的挑戰與處境。隨著第二季留下許多未解之謎，第三季預計將有更多劇情發展空間，這也是該IP持續拓展的多項影視計畫之一。",
-      "url": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
-      "publishedAt": "2026-12-11T01:59:20.000Z",
-      "score": 58,
+      "source": "Hacker News",
+      "originalTitle": "One-shot fifteen minute game creation as an AI benchmark",
+      "translatedTitle": "Hacker News 熱議：以 15 分鐘內單次生成遊戲作為 AI 效能基準",
+      "summaryZh": "近期 Hacker News 社群熱烈討論一項全新的 AI 效能測試指標，核心概念是挑戰人工智慧在短短 15 分鐘內透過單次提示詞（one-shot）完整打造出一款可執行的遊戲。這項新穎的基準測試引發開發者與技術社群關注，藉此評估當前大型語言模型在複雜邏輯生成、程式碼編寫與創意整合上的極限與應用潛力。",
+      "url": "https://news.ycombinator.com/item?id=50864361",
+      "publishedAt": "2026-12-12T10:19:00.000Z",
+      "score": 50,
       "tags": [
-        "Amazon",
-        "異塵餘生",
-        "Fallout",
-        "美劇",
-        "影音串流"
+        "AI",
+        "遊戲開發",
+        "Hacker News",
+        "人工智慧",
+        "基準測試"
       ]
     }
   ]

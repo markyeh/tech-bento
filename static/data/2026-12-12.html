@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tech-bento - 2026/12/11</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", sans-serif; background: #f5f5f5; color: #333; line-height: 1.6; }
+    .container { max-width: 920px; margin: 0 auto; padding: 24px; }
+    .header { padding: 24px 0; border-bottom: 1px solid #ddd; margin-bottom: 24px; }
+    h1 { font-size: 2rem; margin-bottom: 8px; }
+    .date-info { color: #999; font-size: 0.95rem; }
+    .news-list { display: grid; gap: 14px; }
+    .news-card { display: grid; grid-template-columns: 76px 1fr; gap: 20px; padding: 20px; background: white; border: 1px solid #e0e0e0; border-radius: 8px; }
+    .rank { font-size: 1.8rem; font-weight: 800; color: #ff6b6b; line-height: 1; }
+    .content { min-width: 0; }
+    h2 { font-size: 1.3rem; margin-bottom: 12px; line-height: 1.3; }
+    .content p { margin: 12px 0; color: #666; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+    .tags span { padding: 4px 9px; background: #f0f0f0; color: #ff6b6b; border-radius: 999px; font-size: 0.85rem; font-weight: 700; }
+    .meta { display: flex; flex-wrap: wrap; gap: 18px; margin: 12px 0; font-size: 0.9rem; color: #999; }
+    .read-link { display: inline-block; margin-top: 12px; padding: 8px 16px; background: #ff6b6b; color: white; text-decoration: none; border-radius: 6px; font-weight: 700; }
+    .read-link:hover { background: #ff5252; }
+    @media (max-width: 640px) {
+      .container { padding: 16px; }
+      .news-card { grid-template-columns: 1fr; gap: 12px; padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>tech-bento</h1>
+      <div class="date-info">2026/12/11 - Top 5 科技新聞</div>
+    </div>
+    <section class="news-list">
+      
+    <article class="news-card">
+      <div class="rank">#1</div>
+      <div class="content">
+        <h2>Google 升級 SynthID 檢測器，開始支援 C2PA 中繼資料辨識 AI 生成內容</h2>
+        <p>Google 的 SynthID 檢測器現在除了原有的浮水印技術外，也正式支援 C2PA 內容憑證（C2PA content credentials），能更全面地辨識由 AI 生成或編輯的數位內容，並提供詳細的製作背景資訊。SynthID 過去主要用於識別經由 OpenAI、NVIDIA、Apple 等少數企業工具處理過的檔案；而 C2PA 標準則獲得 Adobe Photoshop 以及 Canon、Nikon、Sony 等相機大廠的廣泛支援，可記錄檔案的創作者、編輯工具等歷程。這次整合讓 Google 的工具能跨平台追蹤更多樣的 AI 媒體。</p>
+        <div class="tags"><span>Google</span><span>AI</span><span>SynthID</span><span>C2PA</span><span>OpenAI</span><span>NVIDIA</span><span>Adobe</span></div>
+        <div class="meta">
+          <span>來源：The Verge</span>
+          <span>發布時間：2026/12/12 07:13</span>
+        </div>
+        <a class="read-link" href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#2</div>
+      <div class="content">
+        <h2>科技早報：人工智慧切入試管嬰兒技術、NVIDIA防堵晶片走私</h2>
+        <p>本期 MIT Technology Review 科技早報聚焦兩大焦點。首先，人工智慧技術正快速滲透至醫療領域，甚至被應用於試管嬰兒（IVF）療程中，試圖協助不孕夫婦生育，然而其實際成效與臨床幫助仍有待證實。另一焦點則是晶片大廠 NVIDIA 針對晶片走私問題，正積極規劃並採取防範措施，以確保供應鏈與產品流向符合規範。</p>
+        <div class="tags"><span>AI</span><span>NVIDIA</span><span>醫療科技</span><span>人工智慧</span><span>半導體</span></div>
+        <div class="meta">
+          <span>來源：MIT Technology Review</span>
+          <span>發布時間：2026/12/11 21:10</span>
+        </div>
+        <a class="read-link" href="https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#3</div>
+      <div class="content">
+        <h2>AI 發展史網站 AI Era 梳理自 1700 年代以來的關鍵時刻</h2>
+        <p>近期在 Hacker News 受到討論的「AI Era」網站，整理並記錄了從 1700 年起人工智慧發展的開源時間軸。該平台透過視覺化方式呈現 AI 技術的演進歷程，讓大眾能快速掌握人工智慧百年來的關鍵突破與歷史脈絡。</p>
+        <div class="tags"><span>AI</span><span>人工智慧</span><span>科技歷史</span><span>Hacker News</span></div>
+        <div class="meta">
+          <span>來源：Hacker News</span>
+          <span>發布時間：2026/12/12 09:34</span>
+        </div>
+        <a class="read-link" href="https://eraofai.org/" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#4</div>
+      <div class="content">
+        <h2>OpenAI 推出全新旗艦模型 GPT-6.3 Astra，具備原生影音理解能力</h2>
+        <p>OpenAI 正式推出全新旗艦 AI 模型 GPT-6.3 Astra，主打具備原生影音理解能力。相較於以往需先將影音轉為靜態圖片與文字逐字稿，新模型能直接處理原始音訊與動態影像，大幅提升在創意任務上的表現。GPT-6.3 Astra 不僅能精準捕捉說話者的語調變化，還能理解聲音與動作之間的關聯，展現更為流暢且直覺的多元感官互動能力。</p>
+        <div class="tags"><span>OpenAI</span><span>GPT-6.3 Astra</span><span>人工智慧</span><span>多模態</span></div>
+        <div class="meta">
+          <span>來源：The Verge</span>
+          <span>發布時間：2026/12/12 03:00</span>
+        </div>
+        <a class="read-link" href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#5</div>
+      <div class="content">
+        <h2>Hacker News 熱議：以 15 分鐘內單次生成遊戲作為 AI 效能基準</h2>
+        <p>近期 Hacker News 社群熱烈討論一項全新的 AI 效能測試指標，核心概念是挑戰人工智慧在短短 15 分鐘內透過單次提示詞（one-shot）完整打造出一款可執行的遊戲。這項新穎的基準測試引發開發者與技術社群關注，藉此評估當前大型語言模型在複雜邏輯生成、程式碼編寫與創意整合上的極限與應用潛力。</p>
+        <div class="tags"><span>AI</span><span>遊戲開發</span><span>Hacker News</span><span>人工智慧</span><span>基準測試</span></div>
+        <div class="meta">
+          <span>來源：Hacker News</span>
+          <span>發布時間：2026/12/12 18:19</span>
+        </div>
+        <a class="read-link" href="https://news.ycombinator.com/item?id=50864361" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    </section>
+  </div>
+</body>
+</html>
