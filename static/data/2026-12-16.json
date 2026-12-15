@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T00:29:53+08:00",
+  "items": [
+    {
+      "rank": 1,
+      "source": "MIT Technology Review",
+      "originalTitle": "The Download: Teaching robots to move and the AI clone economy",
+      "translatedTitle": "MIT科技評論：教導機器人移動與AI分身經濟的崛起",
+      "summaryZh": "最新一期MIT科技評論電子報探討了人工智慧發展的最新趨勢。在AI賦予機器人思考能力後，目前的關鍵挑戰是教導它們如何順暢移動。專家指出，現代機器人正邁入結合AI實體化與數位分身經濟的新時代，這將大幅改變未來自動化技術的應用與發展方向。",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "publishedAt": "2026-12-15T13:10:00.000Z",
+      "score": 62,
+      "tags": [
+        "人工智慧",
+        "機器人",
+        "MIT Technology Review",
+        "科技趨勢"
+      ]
+    },
+    {
+      "rank": 2,
+      "source": "The Verge",
+      "originalTitle": "The Dia browser is going all in on the split screen",
+      "translatedTitle": "主打 AI 的 Dia 瀏覽器轉向，執行長坦言使用者其實不在乎甚至討厭 AI",
+      "summaryZh": "開發 Arc 瀏覽器的 The Browser Company 團隊過去幾年一直打造以 AI 為核心的 Dia 瀏覽器。然而，執行長 Josh Miller 近期坦言，使用者其實根本不在乎 AI，甚至比想像中更討厭過度行銷 AI 的功能。在歷經全方位主打 AI 的迷失並獲得 Atlassian 收購後，團隊決定回歸初衷，專注於打造真正好用的網頁瀏覽器。全新亮相的 Dia 瀏覽器雖然仍具備 AI 功能，但設計理念已大幅調整，將重心轉向強化分割畫面等實用瀏覽體驗，不再過度強調 AI。",
+      "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
+      "publishedAt": "2026-12-15T15:30:00.000Z",
+      "score": 55,
+      "tags": [
+        "Dia",
+        "The Browser Company",
+        "網頁瀏覽器",
+        "人工智慧",
+        "Atlassian"
+      ]
+    },
+    {
+      "rank": 3,
+      "source": "Ars Technica",
+      "originalTitle": "A majestic Aslan is front and center in new Magician's Nephew trailer",
+      "translatedTitle": "《魔法師的外甥》釋出全新預告，獅王亞斯藍震撼登場",
+      "summaryZh": " Ars Technica 報導，奇幻經典《納尼亞傳奇》前傳電影《魔法師的外甥》釋出最新預告片。預告中以雄偉的獅王亞斯藍為核心，呈現牠用歌聲創造世界的經典情節，帶領觀眾回到衣櫥故事發生之前的奇幻起源。",
+      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+      "publishedAt": "2026-12-15T14:32:10.000Z",
+      "score": 55,
+      "tags": [
+        "電影",
+        "預告",
+        "納尼亞傳奇",
+        "奇幻"
+      ]
+    },
+    {
+      "rank": 4,
+      "source": "The Verge",
+      "originalTitle": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
+      "translatedTitle": "Spotify 推出全新 Audiobooks Plus 方案，解鎖每月最高 45 小時有聲書聆聽時數",
+      "summaryZh": "Spotify 針對 Premium 個人與家庭方案用戶推出全新的 Audiobooks Plus 附加方案。現有方案原本每月提供 15 小時有聲書時數，透過此次更新，美國、德國、法國與英國的訂戶可額外增加 30 小時，總計達到每月 45 小時。此外，Spotify 也針對紐西蘭、澳洲、愛爾蘭與奧地利推出家庭專屬的有聲書附加方案，讓家庭方案中的每位成員都能擁有獨立的時數。",
+      "url": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
+      "publishedAt": "2026-12-15T14:18:38.000Z",
+      "score": 54,
+      "tags": [
+        "Spotify",
+        "有聲書",
+        "音樂串流",
+        "科技生活"
+      ]
+    },
+    {
+      "rank": 5,
+      "source": "Ars Technica",
+      "originalTitle": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "translatedTitle": "知名科技媒體 Ars Technica 招募資深 AI 記者",
+      "summaryZh": "外媒 Ars Technica 正在公開徵求資深人工智慧（AI）記者加入團隊。這項職缺主要負責報導 AI 領域的最新發展與產業趨勢，適合具備相關專業背景與報導經驗的媒體工作者申請。",
+      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+      "publishedAt": "2026-12-15T13:30:27.000Z",
+      "score": 53,
+      "tags": [
+        "AI",
+        "Ars Technica",
+        "科技媒體",
+        "求職"
+      ]
+    }
+  ]
+}

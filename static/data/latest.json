@@ -1,90 +1,86 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T19:49:19+08:00",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T00:29:53+08:00",
   "items": [
     {
       "rank": 1,
-      "source": "The Verge",
-      "originalTitle": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "translatedTitle": "Google 升級 SynthID 檢測器，開始支援 C2PA 中繼資料辨識 AI 生成內容",
-      "summaryZh": "Google 的 SynthID 檢測器現在除了原有的浮水印技術外，也正式支援 C2PA 內容憑證（C2PA content credentials），能更全面地辨識由 AI 生成或編輯的數位內容，並提供詳細的製作背景資訊。SynthID 過去主要用於識別經由 OpenAI、NVIDIA、Apple 等少數企業工具處理過的檔案；而 C2PA 標準則獲得 Adobe Photoshop 以及 Canon、Nikon、Sony 等相機大廠的廣泛支援，可記錄檔案的創作者、編輯工具等歷程。這次整合讓 Google 的工具能跨平台追蹤更多樣的 AI 媒體。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "publishedAt": "2026-12-11T23:13:05.000Z",
-      "score": 106,
+      "source": "MIT Technology Review",
+      "originalTitle": "The Download: Teaching robots to move and the AI clone economy",
+      "translatedTitle": "MIT科技評論：教導機器人移動與AI分身經濟的崛起",
+      "summaryZh": "最新一期MIT科技評論電子報探討了人工智慧發展的最新趨勢。在AI賦予機器人思考能力後，目前的關鍵挑戰是教導它們如何順暢移動。專家指出，現代機器人正邁入結合AI實體化與數位分身經濟的新時代，這將大幅改變未來自動化技術的應用與發展方向。",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "publishedAt": "2026-12-15T13:10:00.000Z",
+      "score": 62,
       "tags": [
-        "Google",
-        "AI",
-        "SynthID",
-        "C2PA",
-        "OpenAI",
-        "NVIDIA",
-        "Adobe"
+        "人工智慧",
+        "機器人",
+        "MIT Technology Review",
+        "科技趨勢"
       ]
     },
     {
       "rank": 2,
-      "source": "MIT Technology Review",
-      "originalTitle": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "translatedTitle": "科技早報：人工智慧切入試管嬰兒技術、NVIDIA防堵晶片走私",
-      "summaryZh": "本期 MIT Technology Review 科技早報聚焦兩大焦點。首先，人工智慧技術正快速滲透至醫療領域，甚至被應用於試管嬰兒（IVF）療程中，試圖協助不孕夫婦生育，然而其實際成效與臨床幫助仍有待證實。另一焦點則是晶片大廠 NVIDIA 針對晶片走私問題，正積極規劃並採取防範措施，以確保供應鏈與產品流向符合規範。",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "publishedAt": "2026-12-11T13:10:00.000Z",
-      "score": 77,
+      "source": "The Verge",
+      "originalTitle": "The Dia browser is going all in on the split screen",
+      "translatedTitle": "主打 AI 的 Dia 瀏覽器轉向，執行長坦言使用者其實不在乎甚至討厭 AI",
+      "summaryZh": "開發 Arc 瀏覽器的 The Browser Company 團隊過去幾年一直打造以 AI 為核心的 Dia 瀏覽器。然而，執行長 Josh Miller 近期坦言，使用者其實根本不在乎 AI，甚至比想像中更討厭過度行銷 AI 的功能。在歷經全方位主打 AI 的迷失並獲得 Atlassian 收購後，團隊決定回歸初衷，專注於打造真正好用的網頁瀏覽器。全新亮相的 Dia 瀏覽器雖然仍具備 AI 功能，但設計理念已大幅調整，將重心轉向強化分割畫面等實用瀏覽體驗，不再過度強調 AI。",
+      "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
+      "publishedAt": "2026-12-15T15:30:00.000Z",
+      "score": 55,
       "tags": [
-        "AI",
-        "NVIDIA",
-        "醫療科技",
+        "Dia",
+        "The Browser Company",
+        "網頁瀏覽器",
         "人工智慧",
-        "半導體"
+        "Atlassian"
       ]
     },
     {
       "rank": 3,
-      "source": "Hacker News",
-      "originalTitle": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "translatedTitle": "AI 發展史網站 AI Era 梳理自 1700 年代以來的關鍵時刻",
-      "summaryZh": "近期在 Hacker News 受到討論的「AI Era」網站，整理並記錄了從 1700 年起人工智慧發展的開源時間軸。該平台透過視覺化方式呈現 AI 技術的演進歷程，讓大眾能快速掌握人工智慧百年來的關鍵突破與歷史脈絡。",
-      "url": "https://eraofai.org/",
-      "publishedAt": "2026-12-12T01:34:36.000Z",
-      "score": 72,
+      "source": "Ars Technica",
+      "originalTitle": "A majestic Aslan is front and center in new Magician's Nephew trailer",
+      "translatedTitle": "《魔法師的外甥》釋出全新預告，獅王亞斯藍震撼登場",
+      "summaryZh": " Ars Technica 報導，奇幻經典《納尼亞傳奇》前傳電影《魔法師的外甥》釋出最新預告片。預告中以雄偉的獅王亞斯藍為核心，呈現牠用歌聲創造世界的經典情節，帶領觀眾回到衣櫥故事發生之前的奇幻起源。",
+      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+      "publishedAt": "2026-12-15T14:32:10.000Z",
+      "score": 55,
       "tags": [
-        "AI",
-        "人工智慧",
-        "科技歷史",
-        "Hacker News"
+        "電影",
+        "預告",
+        "納尼亞傳奇",
+        "奇幻"
       ]
     },
     {
       "rank": 4,
       "source": "The Verge",
-      "originalTitle": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "translatedTitle": "OpenAI 推出全新旗艦模型 GPT-6.3 Astra，具備原生影音理解能力",
-      "summaryZh": "OpenAI 正式推出全新旗艦 AI 模型 GPT-6.3 Astra，主打具備原生影音理解能力。相較於以往需先將影音轉為靜態圖片與文字逐字稿，新模型能直接處理原始音訊與動態影像，大幅提升在創意任務上的表現。GPT-6.3 Astra 不僅能精準捕捉說話者的語調變化，還能理解聲音與動作之間的關聯，展現更為流暢且直覺的多元感官互動能力。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "publishedAt": "2026-12-11T19:00:00.000Z",
-      "score": 67,
+      "originalTitle": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
+      "translatedTitle": "Spotify 推出全新 Audiobooks Plus 方案，解鎖每月最高 45 小時有聲書聆聽時數",
+      "summaryZh": "Spotify 針對 Premium 個人與家庭方案用戶推出全新的 Audiobooks Plus 附加方案。現有方案原本每月提供 15 小時有聲書時數，透過此次更新，美國、德國、法國與英國的訂戶可額外增加 30 小時，總計達到每月 45 小時。此外，Spotify 也針對紐西蘭、澳洲、愛爾蘭與奧地利推出家庭專屬的有聲書附加方案，讓家庭方案中的每位成員都能擁有獨立的時數。",
+      "url": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
+      "publishedAt": "2026-12-15T14:18:38.000Z",
+      "score": 54,
       "tags": [
-        "OpenAI",
-        "GPT-6.3 Astra",
-        "人工智慧",
-        "多模態"
+        "Spotify",
+        "有聲書",
+        "音樂串流",
+        "科技生活"
       ]
     },
     {
       "rank": 5,
-      "source": "Hacker News",
-      "originalTitle": "One-shot fifteen minute game creation as an AI benchmark",
-      "translatedTitle": "Hacker News 熱議：以 15 分鐘內單次生成遊戲作為 AI 效能基準",
-      "summaryZh": "近期 Hacker News 社群熱烈討論一項全新的 AI 效能測試指標，核心概念是挑戰人工智慧在短短 15 分鐘內透過單次提示詞（one-shot）完整打造出一款可執行的遊戲。這項新穎的基準測試引發開發者與技術社群關注，藉此評估當前大型語言模型在複雜邏輯生成、程式碼編寫與創意整合上的極限與應用潛力。",
-      "url": "https://news.ycombinator.com/item?id=50864361",
-      "publishedAt": "2026-12-12T10:19:00.000Z",
-      "score": 50,
+      "source": "Ars Technica",
+      "originalTitle": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "translatedTitle": "知名科技媒體 Ars Technica 招募資深 AI 記者",
+      "summaryZh": "外媒 Ars Technica 正在公開徵求資深人工智慧（AI）記者加入團隊。這項職缺主要負責報導 AI 領域的最新發展與產業趨勢，適合具備相關專業背景與報導經驗的媒體工作者申請。",
+      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+      "publishedAt": "2026-12-15T13:30:27.000Z",
+      "score": 53,
       "tags": [
         "AI",
-        "遊戲開發",
-        "Hacker News",
-        "人工智慧",
-        "基準測試"
+        "Ars Technica",
+        "科技媒體",
+        "求職"
       ]
     }
   ]
