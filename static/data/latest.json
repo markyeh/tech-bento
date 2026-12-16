@@ -1,86 +1,87 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T00:29:53+08:00",
+  "generatedAt": "2026-12-16T18:08:17+08:00",
   "items": [
     {
       "rank": 1,
-      "source": "MIT Technology Review",
-      "originalTitle": "The Download: Teaching robots to move and the AI clone economy",
-      "translatedTitle": "MIT科技評論：教導機器人移動與AI分身經濟的崛起",
-      "summaryZh": "最新一期MIT科技評論電子報探討了人工智慧發展的最新趨勢。在AI賦予機器人思考能力後，目前的關鍵挑戰是教導它們如何順暢移動。專家指出，現代機器人正邁入結合AI實體化與數位分身經濟的新時代，這將大幅改變未來自動化技術的應用與發展方向。",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "publishedAt": "2026-12-15T13:10:00.000Z",
-      "score": 62,
+      "source": "The Verge",
+      "originalTitle": "Muse AI now has a Windows app",
+      "translatedTitle": "Meta AI 助理 Muse 推出 Windows 專用應用程式",
+      "summaryZh": "Meta 旗下備受關注的 AI 助理 Muse 正式推出 Windows 版本，使用者可透過微軟應用商店下載。繼 9 月推出 Mac 版後，這款原生 Windows 應用程式歷經數月籌備終於問世，完整支援 x64 與 ARM64 架構電腦，並提供選擇性授權以存取電腦功能。Muse 自推出以來獲得市場熱烈迴響，Meta 持續擴大其跨平台生態系。",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "publishedAt": "2026-12-15T18:46:25.000Z",
+      "score": 75,
       "tags": [
-        "人工智慧",
-        "機器人",
-        "MIT Technology Review",
-        "科技趨勢"
+        "Meta",
+        "AI 助理",
+        "Windows",
+        "微軟"
       ]
     },
     {
       "rank": 2,
       "source": "The Verge",
-      "originalTitle": "The Dia browser is going all in on the split screen",
-      "translatedTitle": "主打 AI 的 Dia 瀏覽器轉向，執行長坦言使用者其實不在乎甚至討厭 AI",
-      "summaryZh": "開發 Arc 瀏覽器的 The Browser Company 團隊過去幾年一直打造以 AI 為核心的 Dia 瀏覽器。然而，執行長 Josh Miller 近期坦言，使用者其實根本不在乎 AI，甚至比想像中更討厭過度行銷 AI 的功能。在歷經全方位主打 AI 的迷失並獲得 Atlassian 收購後，團隊決定回歸初衷，專注於打造真正好用的網頁瀏覽器。全新亮相的 Dia 瀏覽器雖然仍具備 AI 功能，但設計理念已大幅調整，將重心轉向強化分割畫面等實用瀏覽體驗，不再過度強調 AI。",
-      "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
-      "publishedAt": "2026-12-15T15:30:00.000Z",
-      "score": 55,
+      "originalTitle": "Gemini’s computer use is now free on Mac",
+      "translatedTitle": "Google Gemini 的 Mac 電腦操作功能現在開放免費使用",
+      "summaryZh": "Google 宣布其 Gemini App 的「電腦操作」（computer use）功能即日起在 Mac 上開放免費使用。這項功能先前僅限付費訂閱戶使用，現在已陸續向美國、印度、日本與南韓等地的 18 歲以上個人 Google 帳號用戶開放英文版。Gemini 可在背景視窗中協助使用者處理繁瑣或重複的桌面任務，例如從 PDF 擷取規格填寫表單、批次編輯照片，或是協助比對運費報價，並提供即時預覽畫面讓用戶隨時掌握進度。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "publishedAt": "2026-12-15T21:45:14.000Z",
+      "score": 68,
       "tags": [
-        "Dia",
-        "The Browser Company",
-        "網頁瀏覽器",
-        "人工智慧",
-        "Atlassian"
+        "Google",
+        "Gemini",
+        "Mac",
+        "人工智慧"
       ]
     },
     {
       "rank": 3,
-      "source": "Ars Technica",
-      "originalTitle": "A majestic Aslan is front and center in new Magician's Nephew trailer",
-      "translatedTitle": "《魔法師的外甥》釋出全新預告，獅王亞斯藍震撼登場",
-      "summaryZh": " Ars Technica 報導，奇幻經典《納尼亞傳奇》前傳電影《魔法師的外甥》釋出最新預告片。預告中以雄偉的獅王亞斯藍為核心，呈現牠用歌聲創造世界的經典情節，帶領觀眾回到衣櫥故事發生之前的奇幻起源。",
-      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-      "publishedAt": "2026-12-15T14:32:10.000Z",
-      "score": 55,
+      "source": "Hacker News",
+      "originalTitle": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "translatedTitle": "開發者發現 Anthropic 與 OpenAI 軟體開發套件讓 Go 語言編譯檔暴增 75MB",
+      "summaryZh": "有開發者在 Hacker News 分享技術貼文指出，在 Go 專案中引入 Anthropic 與 OpenAI 的官方軟體開發套件（SDK）後，竟然導致編譯出來的二進位檔案（binary）體積暴增了 75MB，引發社群對大型 AI 服務官方工具包肥大化問題的關注與討論。",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "publishedAt": "2026-12-15T16:19:24.000Z",
+      "score": 63,
       "tags": [
-        "電影",
-        "預告",
-        "納尼亞傳奇",
-        "奇幻"
+        "Anthropic",
+        "OpenAI",
+        "Go",
+        "SDK",
+        "軟體開發"
       ]
     },
     {
       "rank": 4,
       "source": "The Verge",
-      "originalTitle": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
-      "translatedTitle": "Spotify 推出全新 Audiobooks Plus 方案，解鎖每月最高 45 小時有聲書聆聽時數",
-      "summaryZh": "Spotify 針對 Premium 個人與家庭方案用戶推出全新的 Audiobooks Plus 附加方案。現有方案原本每月提供 15 小時有聲書時數，透過此次更新，美國、德國、法國與英國的訂戶可額外增加 30 小時，總計達到每月 45 小時。此外，Spotify 也針對紐西蘭、澳洲、愛爾蘭與奧地利推出家庭專屬的有聲書附加方案，讓家庭方案中的每位成員都能擁有獨立的時數。",
-      "url": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
-      "publishedAt": "2026-12-15T14:18:38.000Z",
-      "score": 54,
+      "originalTitle": "Sky blue is the future of LG’s RGB LED TVs",
+      "translatedTitle": "LG 將於 CES 2027 推出天藍色背光 RGB LED 電視",
+      "summaryZh": "LG 預告將在 CES 2027 展出新一代的 RGB LED 電視旗艦款，最大亮點在於背光系統中加入青色（天藍色）光源。這款 116 吋的 Quad Color Micro RGB AI MRGB99 電視，採用比前一代縮小 33% 的紅、綠、藍、青四色 LED 晶片，並搭配優化的彩色濾光片。LG 表示，該機種的色域涵蓋範圍可達 BT.2020 色彩空間的 130%，超越去年機種的 100%。",
+      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+      "publishedAt": "2026-12-16T01:00:00.000Z",
+      "score": 57,
       "tags": [
-        "Spotify",
-        "有聲書",
-        "音樂串流",
-        "科技生活"
+        "LG",
+        "CES 2027",
+        "LED TV",
+        "顯示器"
       ]
     },
     {
       "rank": 5,
       "source": "Ars Technica",
-      "originalTitle": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-      "translatedTitle": "知名科技媒體 Ars Technica 招募資深 AI 記者",
-      "summaryZh": "外媒 Ars Technica 正在公開徵求資深人工智慧（AI）記者加入團隊。這項職缺主要負責報導 AI 領域的最新發展與產業趨勢，適合具備相關專業背景與報導經驗的媒體工作者申請。",
-      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-      "publishedAt": "2026-12-15T13:30:27.000Z",
-      "score": 53,
+      "originalTitle": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "translatedTitle": "Google 發表 Lyria 4 音樂 AI，強調更強大的創作掌控力",
+      "summaryZh": "Google 旗下 DeepMind 團隊正式發表全新音樂生成 AI 模型 Lyria 4。該團隊指出，Lyria 4 的核心設計理念是成為創作者表達創意的實用工具，並透過提供更豐富的操控選項，讓使用者在音樂創作過程中擁有更高的主導權與自由度。",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "publishedAt": "2026-12-15T18:00:31.000Z",
+      "score": 52,
       "tags": [
+        "Google",
+        "DeepMind",
         "AI",
-        "Ars Technica",
-        "科技媒體",
-        "求職"
+        "人工智慧",
+        "音樂創作"
       ]
     }
   ]
