@@ -1,87 +1,88 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T18:08:17+08:00",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T10:09:23+08:00",
   "items": [
     {
       "rank": 1,
-      "source": "The Verge",
-      "originalTitle": "Muse AI now has a Windows app",
-      "translatedTitle": "Meta AI 助理 Muse 推出 Windows 專用應用程式",
-      "summaryZh": "Meta 旗下備受關注的 AI 助理 Muse 正式推出 Windows 版本，使用者可透過微軟應用商店下載。繼 9 月推出 Mac 版後，這款原生 Windows 應用程式歷經數月籌備終於問世，完整支援 x64 與 ARM64 架構電腦，並提供選擇性授權以存取電腦功能。Muse 自推出以來獲得市場熱烈迴響，Meta 持續擴大其跨平台生態系。",
-      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "publishedAt": "2026-12-15T18:46:25.000Z",
-      "score": 75,
+      "source": "MIT Technology Review",
+      "originalTitle": "Making data security an advantage in the AI era",
+      "translatedTitle": "在AI時代將資料安全轉化為競爭優勢",
+      "summaryZh": "人工智慧雖能協助企業加速數據分析並訓練更強大的模型，但企業在擴大應用AI之際，正面臨一項核心挑戰：如何在不增加機密外洩風險的情況下開放更多資料。特別是在後量子密碼學的規範即將上路之際，兼顧資料可用性與安全性已成為企業發展AI的重要課題。",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "publishedAt": "2026-12-16T13:00:00.000Z",
+      "score": 82,
       "tags": [
-        "Meta",
-        "AI 助理",
-        "Windows",
-        "微軟"
+        "AI",
+        "資料安全",
+        "資訊安全",
+        "後量子密碼學",
+        "企業應用"
       ]
     },
     {
       "rank": 2,
       "source": "The Verge",
-      "originalTitle": "Gemini’s computer use is now free on Mac",
-      "translatedTitle": "Google Gemini 的 Mac 電腦操作功能現在開放免費使用",
-      "summaryZh": "Google 宣布其 Gemini App 的「電腦操作」（computer use）功能即日起在 Mac 上開放免費使用。這項功能先前僅限付費訂閱戶使用，現在已陸續向美國、印度、日本與南韓等地的 18 歲以上個人 Google 帳號用戶開放英文版。Gemini 可在背景視窗中協助使用者處理繁瑣或重複的桌面任務，例如從 PDF 擷取規格填寫表單、批次編輯照片，或是協助比對運費報價，並提供即時預覽畫面讓用戶隨時掌握進度。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "publishedAt": "2026-12-15T21:45:14.000Z",
-      "score": 68,
+      "originalTitle": "Even Apple can’t make ‘health age’ a good idea",
+      "translatedTitle": "蘋果健康 App 的「健康年齡」功能為何爭議不斷？",
+      "summaryZh": "外媒針對蘋果健康 App 的「健康年齡」功能進行深度探討與吐槽，指出該功能在實際運作時數據波動劇烈，甚至出現與真實年齡極度不符的計算結果。文章同時延伸討論了 Meta 等科技巨頭試圖透過智慧穿戴裝置、感測器與 AI 代理來全方位監控個人健康與飲食的趨勢，認為這類過度量化身體數據的做法，未必能真正為使用者帶來實質助益。",
+      "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+      "publishedAt": "2026-12-16T18:00:00.000Z",
+      "score": 80,
       "tags": [
-        "Google",
-        "Gemini",
-        "Mac",
+        "Apple",
+        "Meta",
+        "健康科技",
+        "穿戴裝置",
         "人工智慧"
       ]
     },
     {
       "rank": 3,
-      "source": "Hacker News",
-      "originalTitle": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "translatedTitle": "開發者發現 Anthropic 與 OpenAI 軟體開發套件讓 Go 語言編譯檔暴增 75MB",
-      "summaryZh": "有開發者在 Hacker News 分享技術貼文指出，在 Go 專案中引入 Anthropic 與 OpenAI 的官方軟體開發套件（SDK）後，竟然導致編譯出來的二進位檔案（binary）體積暴增了 75MB，引發社群對大型 AI 服務官方工具包肥大化問題的關注與討論。",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "publishedAt": "2026-12-15T16:19:24.000Z",
-      "score": 63,
+      "source": "The Verge",
+      "originalTitle": "OpenAI thinks AI agents need to get simpler",
+      "translatedTitle": "OpenAI：AI 代理的下一步是化繁為簡，目標 2027 年擴大用戶基礎",
+      "summaryZh": "隨著 AI 代理（AI agents）從概念走向實際任務處理，OpenAI 核心產品與平台負責人 Thibault Sottiaux 指出，產業發展的核心將轉向「精簡化」。OpenAI 希望在 2027 年前盡可能降低使用門檻，讓一般大眾能更簡單地操作代理式 AI，藉此在應對大眾疑慮的同時，進一步擴大客戶規模。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "publishedAt": "2026-12-16T16:33:19.000Z",
+      "score": 70,
       "tags": [
-        "Anthropic",
         "OpenAI",
-        "Go",
-        "SDK",
-        "軟體開發"
+        "AI Agents",
+        "人工智慧",
+        "科技趨勢"
       ]
     },
     {
       "rank": 4,
       "source": "The Verge",
-      "originalTitle": "Sky blue is the future of LG’s RGB LED TVs",
-      "translatedTitle": "LG 將於 CES 2027 推出天藍色背光 RGB LED 電視",
-      "summaryZh": "LG 預告將在 CES 2027 展出新一代的 RGB LED 電視旗艦款，最大亮點在於背光系統中加入青色（天藍色）光源。這款 116 吋的 Quad Color Micro RGB AI MRGB99 電視，採用比前一代縮小 33% 的紅、綠、藍、青四色 LED 晶片，並搭配優化的彩色濾光片。LG 表示，該機種的色域涵蓋範圍可達 BT.2020 色彩空間的 130%，超越去年機種的 100%。",
-      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-      "publishedAt": "2026-12-16T01:00:00.000Z",
-      "score": 57,
+      "originalTitle": "You can talk to Muse on Meta’s AI smart glasses now",
+      "translatedTitle": "Meta 智慧眼鏡在美推出 Muse AI 助理測試版，支援跨裝置互動",
+      "summaryZh": "Meta 開始在美國向旗下 AI 智慧眼鏡推出名為 Muse 的測試版功能。用戶可直接透過語音喚醒眼鏡，應用場景包含購物設定提醒、查詢旅遊行程，或是將傳單上的活動加入行事曆。此外，Muse 支援跨裝置連續對話與工作處理，例如用戶能在眼鏡上要求編輯文件，隨後再透過手機確認修改內容。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "publishedAt": "2026-12-16T18:30:00.000Z",
+      "score": 60,
       "tags": [
-        "LG",
-        "CES 2027",
-        "LED TV",
-        "顯示器"
+        "Meta",
+        "AI",
+        "智慧眼鏡",
+        "語音助理"
       ]
     },
     {
       "rank": 5,
-      "source": "Ars Technica",
-      "originalTitle": "Google announces Lyria 4 music AI with more \"creative control\"",
-      "translatedTitle": "Google 發表 Lyria 4 音樂 AI，強調更強大的創作掌控力",
-      "summaryZh": "Google 旗下 DeepMind 團隊正式發表全新音樂生成 AI 模型 Lyria 4。該團隊指出，Lyria 4 的核心設計理念是成為創作者表達創意的實用工具，並透過提供更豐富的操控選項，讓使用者在音樂創作過程中擁有更高的主導權與自由度。",
-      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "publishedAt": "2026-12-15T18:00:31.000Z",
-      "score": 52,
+      "source": "The Verge",
+      "originalTitle": "Google scraps plan to force schools to allow AI summaries to use search",
+      "translatedTitle": "Google 撤回爭議政策！教育版帳號未來可手動關閉 AI 搜尋摘要",
+      "summaryZh": "Google 與美國聯邦貿易委員會（FTC）達成和解，宣佈更改針對校園與青少年帳號的 AI 政策。未來學校管理者與家長將能自主選擇，讓學生使用的 Google 搜尋版本不包含 AI Overviews、AI Mode 或 Lens 等生成式 AI 功能，但仍可保留網頁、圖片、影片、新聞與圖書等傳統搜尋分頁，提供更具彈性的使用環境。",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "publishedAt": "2026-12-16T18:20:59.000Z",
+      "score": 60,
       "tags": [
         "Google",
-        "DeepMind",
-        "AI",
-        "人工智慧",
-        "音樂創作"
+        "FTC",
+        "AI Overviews",
+        "教育科技",
+        "資安隱私"
       ]
     }
   ]
