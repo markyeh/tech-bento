@@ -1,88 +1,86 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T10:09:23+08:00",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T09:19:53+08:00",
   "items": [
     {
       "rank": 1,
-      "source": "MIT Technology Review",
-      "originalTitle": "Making data security an advantage in the AI era",
-      "translatedTitle": "在AI時代將資料安全轉化為競爭優勢",
-      "summaryZh": "人工智慧雖能協助企業加速數據分析並訓練更強大的模型，但企業在擴大應用AI之際，正面臨一項核心挑戰：如何在不增加機密外洩風險的情況下開放更多資料。特別是在後量子密碼學的規範即將上路之際，兼顧資料可用性與安全性已成為企業發展AI的重要課題。",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "publishedAt": "2026-12-16T13:00:00.000Z",
-      "score": 82,
+      "source": "The Verge",
+      "originalTitle": "Congress found a guy they’re madder at than Jensen Huang",
+      "translatedTitle": "美國商務部長出席國會聽證會慘遭兩黨議員砲轟，先進晶片走私案成焦點",
+      "summaryZh": "美國商務部長 Howard Lutnick 近日出席參議院聽證會，試圖就 NVIDIA 高階晶片疑似走私至中國的案件卸責，但遭到跨黨派議員的強烈質疑與抨擊。長達三小時的質詢中，議員們不僅質疑其適任性，更直言他的作法正傷害國家。這起國家安全醜聞同時涉及 NVIDIA 執行長 Jensen Huang 的相關風波，引發國會高度關注。",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "publishedAt": "2026-12-17T21:56:23.000Z",
+      "score": 88,
       "tags": [
-        "AI",
-        "資料安全",
-        "資訊安全",
-        "後量子密碼學",
-        "企業應用"
+        "NVIDIA",
+        "美國國會",
+        "晶片走私",
+        "美國商務部"
       ]
     },
     {
       "rank": 2,
-      "source": "The Verge",
-      "originalTitle": "Even Apple can’t make ‘health age’ a good idea",
-      "translatedTitle": "蘋果健康 App 的「健康年齡」功能為何爭議不斷？",
-      "summaryZh": "外媒針對蘋果健康 App 的「健康年齡」功能進行深度探討與吐槽，指出該功能在實際運作時數據波動劇烈，甚至出現與真實年齡極度不符的計算結果。文章同時延伸討論了 Meta 等科技巨頭試圖透過智慧穿戴裝置、感測器與 AI 代理來全方位監控個人健康與飲食的趨勢，認為這類過度量化身體數據的做法，未必能真正為使用者帶來實質助益。",
-      "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
-      "publishedAt": "2026-12-16T18:00:00.000Z",
-      "score": 80,
+      "source": "MIT Technology Review",
+      "originalTitle": "Why is the world so worried about China’s control of rare earths?",
+      "translatedTitle": "全球為何高度關注中國對稀土資源的掌控？",
+      "summaryZh": "在近期的 G20 高峰會中，除了烏克蘭戰爭與人工智慧治理等全球議題外，稀土金屬與鑭系元素（如鏑）的供應鏈掌控權也成為各國領袖關注的焦點。隨著國際局勢變化，中國對稀土資源的壟斷與控制，已成為牽動全球地緣政治與科技發展的重要關鍵。",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "publishedAt": "2026-12-17T11:00:00.000Z",
+      "score": 83,
       "tags": [
-        "Apple",
-        "Meta",
-        "健康科技",
-        "穿戴裝置",
-        "人工智慧"
+        "稀土",
+        "供應鏈",
+        "G20",
+        "地緣政治"
       ]
     },
     {
       "rank": 3,
       "source": "The Verge",
-      "originalTitle": "OpenAI thinks AI agents need to get simpler",
-      "translatedTitle": "OpenAI：AI 代理的下一步是化繁為簡，目標 2027 年擴大用戶基礎",
-      "summaryZh": "隨著 AI 代理（AI agents）從概念走向實際任務處理，OpenAI 核心產品與平台負責人 Thibault Sottiaux 指出，產業發展的核心將轉向「精簡化」。OpenAI 希望在 2027 年前盡可能降低使用門檻，讓一般大眾能更簡單地操作代理式 AI，藉此在應對大眾疑慮的同時，進一步擴大客戶規模。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "publishedAt": "2026-12-16T16:33:19.000Z",
-      "score": 70,
+      "originalTitle": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "translatedTitle": "OpenAI 最新旗艦模型 GPT-6.3 Astra 遭網友惡搞成「全能監控神器」",
+      "summaryZh": "OpenAI 近期推出的旗艦模型 GPT-6.3 Astra 引起網路熱議，許多用戶上傳短片展示其驚人的影像與聲音解析能力。這款模型被用來猜測密碼、讀唇語、還原碎紙文件，甚至解讀球場上的情侶爭執與監聽對話。雖然這些病毒式影片展現了強大的人工智慧功能，但也引發外界對於個人隱私遭到侵犯的擔憂。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "publishedAt": "2026-12-17T18:53:08.000Z",
+      "score": 78,
       "tags": [
         "OpenAI",
-        "AI Agents",
         "人工智慧",
+        "GPT-6.3 Astra",
+        "資安隱私",
         "科技趨勢"
       ]
     },
     {
       "rank": 4,
       "source": "The Verge",
-      "originalTitle": "You can talk to Muse on Meta’s AI smart glasses now",
-      "translatedTitle": "Meta 智慧眼鏡在美推出 Muse AI 助理測試版，支援跨裝置互動",
-      "summaryZh": "Meta 開始在美國向旗下 AI 智慧眼鏡推出名為 Muse 的測試版功能。用戶可直接透過語音喚醒眼鏡，應用場景包含購物設定提醒、查詢旅遊行程，或是將傳單上的活動加入行事曆。此外，Muse 支援跨裝置連續對話與工作處理，例如用戶能在眼鏡上要求編輯文件，隨後再透過手機確認修改內容。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "publishedAt": "2026-12-16T18:30:00.000Z",
-      "score": 60,
+      "originalTitle": "You can use Claude to dictate text in other apps and websites now",
+      "translatedTitle": "Anthropic 推出 Claude 桌面版「快速書寫」功能，支援語音直接輸入至各大應用程式",
+      "summaryZh": "人工智慧新創公司 Anthropic 為 Claude 桌面版推出全新的「快速書寫」測試功能，支援 Windows、Mac 及 Linux 作業系統。使用者只要在設定中開啟該功能，並在其他應用程式或網頁的文字欄位中按下快捷鍵，就能直接透過語音進行聽寫，讓 Claude 即時將語音轉為文字輸入，省去以往需要手動複製貼上的麻煩。此外，使用者還能透過另一組快捷鍵直接要求 Claude 生成草稿，大幅提升跨應用程式協作的便利性。目前此功能適用於絕大多數的第三方軟體與網站，但終端機與密碼欄位則不支援。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "publishedAt": "2026-12-17T18:12:25.000Z",
+      "score": 77,
       "tags": [
-        "Meta",
+        "Anthropic",
+        "Claude",
         "AI",
-        "智慧眼鏡",
-        "語音助理"
+        "語音輸入"
       ]
     },
     {
       "rank": 5,
-      "source": "The Verge",
-      "originalTitle": "Google scraps plan to force schools to allow AI summaries to use search",
-      "translatedTitle": "Google 撤回爭議政策！教育版帳號未來可手動關閉 AI 搜尋摘要",
-      "summaryZh": "Google 與美國聯邦貿易委員會（FTC）達成和解，宣佈更改針對校園與青少年帳號的 AI 政策。未來學校管理者與家長將能自主選擇，讓學生使用的 Google 搜尋版本不包含 AI Overviews、AI Mode 或 Lens 等生成式 AI 功能，但仍可保留網頁、圖片、影片、新聞與圖書等傳統搜尋分頁，提供更具彈性的使用環境。",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "publishedAt": "2026-12-16T18:20:59.000Z",
-      "score": 60,
+      "source": "Ars Technica",
+      "originalTitle": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "translatedTitle": "傳 OpenAI 延後推出智慧音箱，正評估企業應用潛力",
+      "summaryZh": "外媒報導，OpenAI 原訂於今年亮相的首款硬體裝置智慧音箱將延期推出。知情人士指出，該公司目前正在重新評估這項產品的商業應用模式與潛在市場價值，因此暫時取消了原定的發表計畫。",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "publishedAt": "2026-12-17T21:45:45.000Z",
+      "score": 66,
       "tags": [
-        "Google",
-        "FTC",
-        "AI Overviews",
-        "教育科技",
-        "資安隱私"
+        "OpenAI",
+        "智慧音箱",
+        "人工智慧",
+        "硬體"
       ]
     }
   ]
