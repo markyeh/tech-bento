@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tech-bento - 2026/12/19</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", sans-serif; background: #f5f5f5; color: #333; line-height: 1.6; }
+    .container { max-width: 920px; margin: 0 auto; padding: 24px; }
+    .header { padding: 24px 0; border-bottom: 1px solid #ddd; margin-bottom: 24px; }
+    h1 { font-size: 2rem; margin-bottom: 8px; }
+    .date-info { color: #999; font-size: 0.95rem; }
+    .news-list { display: grid; gap: 14px; }
+    .news-card { display: grid; grid-template-columns: 76px 1fr; gap: 20px; padding: 20px; background: white; border: 1px solid #e0e0e0; border-radius: 8px; }
+    .rank { font-size: 1.8rem; font-weight: 800; color: #ff6b6b; line-height: 1; }
+    .content { min-width: 0; }
+    h2 { font-size: 1.3rem; margin-bottom: 12px; line-height: 1.3; }
+    .content p { margin: 12px 0; color: #666; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+    .tags span { padding: 4px 9px; background: #f0f0f0; color: #ff6b6b; border-radius: 999px; font-size: 0.85rem; font-weight: 700; }
+    .meta { display: flex; flex-wrap: wrap; gap: 18px; margin: 12px 0; font-size: 0.9rem; color: #999; }
+    .read-link { display: inline-block; margin-top: 12px; padding: 8px 16px; background: #ff6b6b; color: white; text-decoration: none; border-radius: 6px; font-weight: 700; }
+    .read-link:hover { background: #ff5252; }
+    @media (max-width: 640px) {
+      .container { padding: 16px; }
+      .news-card { grid-template-columns: 1fr; gap: 12px; padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>tech-bento</h1>
+      <div class="date-info">2026/12/19 - Top 5 科技新聞</div>
+    </div>
+    <section class="news-list">
+      
+    <article class="news-card">
+      <div class="rank">#1</div>
+      <div class="content">
+        <h2>資安研究發現：Signal 桌面版刪除聊天室後仍會保留聯絡人資訊</h2>
+        <p>資安研究人員指出，加密通訊軟體 Signal 的桌面版（Signal Desktop）在使用者刪除聊天室紀錄後，仍會在本地端殘留聯絡人相關資訊。這項發現引發外界對隱私保護機制的關注，提醒用戶即便清理了對話紀錄，裝置上仍可能存有數位足跡。</p>
+        <div class="tags"><span>Signal</span><span>資安</span><span>隱私</span><span>軟體漏洞</span></div>
+        <div class="meta">
+          <span>來源：Hacker News</span>
+          <span>發布時間：2026/12/20 04:49</span>
+        </div>
+        <a class="read-link" href="https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#2</div>
+      <div class="content">
+        <h2>90歲高齡發明家用X光片與手術刀創作絕美藝術品爆紅</h2>
+        <p>現年90歲的發明家 Mateo Flórez 近期在網路上引起熱烈討論。他打破常規，利用醫療用X光片以及手術刀作為主要創作工具，雕刻出令人驚豔的獨特藝術畫作。這項結合科學影像與精細工藝的創作方式，不僅展現了高齡長者的無限創意，也在 Hacker News 等網路社群引發關注與熱議。</p>
+        <div class="tags"><span>發明家</span><span>藝術創作</span><span>高齡創新</span><span>網路爆紅</span></div>
+        <div class="meta">
+          <span>來源：Hacker News</span>
+          <span>發布時間：2026/12/20 04:02</span>
+        </div>
+        <a class="read-link" href="https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#3</div>
+      <div class="content">
+        <h2>資安新創 Manifold 開源 Chicane 工具，協助企業防禦 AI 驅動的網路攻擊</h2>
+        <p>資安新創公司 Manifold 近日宣佈開源全新防禦工具 Chicane，旨在協助企業有效抵禦日益增加且由人工智慧驅動的網路攻擊。這項工具透過設立網路誘餌等機制，提升系統的整體安全性，幫助資安團隊在面對自動化與智慧化攻擊時，能有更強的預防與應變能力。</p>
+        <div class="tags"><span>資安</span><span>開源</span><span>人工智慧</span><span>網路安全</span><span>Manifold</span></div>
+        <div class="meta">
+          <span>來源：Hacker News</span>
+          <span>發布時間：2026/12/20 01:41</span>
+        </div>
+        <a class="read-link" href="https://www.manifold.security/blog/chicane-open-source-web-decoy" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#4</div>
+      <div class="content">
+        <h2>人工智慧真的能打造出《GTA 6》嗎？外媒解析為何AI無法取代人類創造力</h2>
+        <p>《GTA 6》作為美國遊戲史上規模最大的作品，其成功關鍵在於開發團隊精心雕琢的細節與人類的無窮創意，讓玩家在探索時能感受到設計者的用心。然而，部分AI領域人士卻認為，僅需少量人類介入就能透過AI重現這類大作，這完全忽略了遊戲開發所需的深厚工藝與巧思，顯示現階段AI仍無法真正取代人類在遊戲創作中的核心價值。</p>
+        <div class="tags"><span>GTA 6</span><span>人工智慧</span><span>遊戲開發</span><span>科技趨勢</span></div>
+        <div class="meta">
+          <span>來源：The Verge</span>
+          <span>發布時間：2026/12/19 22:00</span>
+        </div>
+        <a class="read-link" href="https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#5</div>
+      <div class="content">
+        <h2>開發者熱議：如何避免支付昂貴的 Claude API 費用</h2>
+        <p>近期在 Hacker News 上引發熱烈討論的文章指出，開發者在使用 Anthropic 的 Claude API 時，可以透過特定技巧與策略來節省高昂的開發成本，避免不必要的開支，這對於依賴生成式 AI 進行應用的開發團隊來說是一大實用參考。</p>
+        <div class="tags"><span>Anthropic</span><span>Claude</span><span>API</span><span>AI 開發</span></div>
+        <div class="meta">
+          <span>來源：Hacker News</span>
+          <span>發布時間：2026/12/20 06:47</span>
+        </div>
+        <a class="read-link" href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    </section>
+  </div>
+</body>
+</html>

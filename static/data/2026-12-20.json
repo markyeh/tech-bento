@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T08:35:18+08:00",
+  "items": [
+    {
+      "rank": 1,
+      "source": "Hacker News",
+      "originalTitle": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "translatedTitle": "資安研究發現：Signal 桌面版刪除聊天室後仍會保留聯絡人資訊",
+      "summaryZh": "資安研究人員指出，加密通訊軟體 Signal 的桌面版（Signal Desktop）在使用者刪除聊天室紀錄後，仍會在本地端殘留聯絡人相關資訊。這項發現引發外界對隱私保護機制的關注，提醒用戶即便清理了對話紀錄，裝置上仍可能存有數位足跡。",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "publishedAt": "2026-12-19T20:49:45.000Z",
+      "score": 48,
+      "tags": [
+        "Signal",
+        "資安",
+        "隱私",
+        "軟體漏洞"
+      ]
+    },
+    {
+      "rank": 2,
+      "source": "Hacker News",
+      "originalTitle": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "translatedTitle": "90歲高齡發明家用X光片與手術刀創作絕美藝術品爆紅",
+      "summaryZh": "現年90歲的發明家 Mateo Flórez 近期在網路上引起熱烈討論。他打破常規，利用醫療用X光片以及手術刀作為主要創作工具，雕刻出令人驚豔的獨特藝術畫作。這項結合科學影像與精細工藝的創作方式，不僅展現了高齡長者的無限創意，也在 Hacker News 等網路社群引發關注與熱議。",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "publishedAt": "2026-12-19T20:02:01.000Z",
+      "score": 47,
+      "tags": [
+        "發明家",
+        "藝術創作",
+        "高齡創新",
+        "網路爆紅"
+      ]
+    },
+    {
+      "rank": 3,
+      "source": "Hacker News",
+      "originalTitle": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "translatedTitle": "資安新創 Manifold 開源 Chicane 工具，協助企業防禦 AI 驅動的網路攻擊",
+      "summaryZh": "資安新創公司 Manifold 近日宣佈開源全新防禦工具 Chicane，旨在協助企業有效抵禦日益增加且由人工智慧驅動的網路攻擊。這項工具透過設立網路誘餌等機制，提升系統的整體安全性，幫助資安團隊在面對自動化與智慧化攻擊時，能有更強的預防與應變能力。",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "publishedAt": "2026-12-19T17:41:33.000Z",
+      "score": 45,
+      "tags": [
+        "資安",
+        "開源",
+        "人工智慧",
+        "網路安全",
+        "Manifold"
+      ]
+    },
+    {
+      "rank": 4,
+      "source": "The Verge",
+      "originalTitle": "Of course AI can’t make GTA VI",
+      "translatedTitle": "人工智慧真的能打造出《GTA 6》嗎？外媒解析為何AI無法取代人類創造力",
+      "summaryZh": "《GTA 6》作為美國遊戲史上規模最大的作品，其成功關鍵在於開發團隊精心雕琢的細節與人類的無窮創意，讓玩家在探索時能感受到設計者的用心。然而，部分AI領域人士卻認為，僅需少量人類介入就能透過AI重現這類大作，這完全忽略了遊戲開發所需的深厚工藝與巧思，顯示現階段AI仍無法真正取代人類在遊戲創作中的核心價值。",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "publishedAt": "2026-12-19T14:00:00.000Z",
+      "score": 45,
+      "tags": [
+        "GTA 6",
+        "人工智慧",
+        "遊戲開發",
+        "科技趨勢"
+      ]
+    },
+    {
+      "rank": 5,
+      "source": "Hacker News",
+      "originalTitle": "Don't Pay Claude API Rates",
+      "translatedTitle": "開發者熱議：如何避免支付昂貴的 Claude API 費用",
+      "summaryZh": "近期在 Hacker News 上引發熱烈討論的文章指出，開發者在使用 Anthropic 的 Claude API 時，可以透過特定技巧與策略來節省高昂的開發成本，避免不必要的開支，這對於依賴生成式 AI 進行應用的開發團隊來說是一大實用參考。",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "publishedAt": "2026-12-19T22:47:07.000Z",
+      "score": 44,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "API",
+        "AI 開發"
+      ]
+    }
+  ]
+}
