@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T09:01:07+08:00",
+  "items": [
+    {
+      "rank": 1,
+      "source": "The Verge",
+      "originalTitle": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "translatedTitle": "OpenAI 宣稱成功破解數學界世紀難題「貝克與斯溫納頓-戴爾猜想」",
+      "summaryZh": "OpenAI 團隊在社群平台發文透露，已在其線上數學成果庫進行重大更新，宣稱成功破解數學界知名的七大千禧年大獎問題之一「貝克與斯溫納頓-戴爾猜想（Birch and Swinnerton-Dyer conjecture）」。這項難題困擾全球頂尖數學家數十年之久。若經學界正式驗證，將成為人工智慧在數學領域又一項顛覆性的重大突破，也凸顯出 AI 技術正以極快速度衝擊傳統科學研究。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "publishedAt": "2026-12-20T11:59:15.000Z",
+      "score": 57,
+      "tags": [
+        "OpenAI",
+        "AI",
+        "人工智慧",
+        "數學",
+        "千禧年大獎問題"
+      ]
+    },
+    {
+      "rank": 2,
+      "source": "Hacker News",
+      "originalTitle": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "translatedTitle": "研究指出：食用藍莓能增加大腦認知相關區域的血流量",
+      "summaryZh": "根據堪薩斯大學醫學中心的研究顯示，食用藍莓有助於促進大腦中與認知功能相關區域的血液循環。這項發現為日常飲食與大腦健康的關聯提供了進一步的科學依據，吸引了許多關注健康與營養的科技與醫學社群討論。",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "publishedAt": "2026-12-20T16:57:50.000Z",
+      "score": 44,
+      "tags": [
+        "健康科技",
+        "大腦保健",
+        "飲食營養",
+        "科學研究"
+      ]
+    },
+    {
+      "rank": 3,
+      "source": "The Verge",
+      "originalTitle": "The US is supercharging car dependency",
+      "translatedTitle": "美國政策轉向：川普簽署行政命令凍結電動車充電站聯邦補助，加劇汽車依賴",
+      "summaryZh": "外媒報導指出，美國總統當選人川普在展開第二任期之際，迅速簽署名為「釋放美國能源」的行政命令，正式停止聯邦政府對電動車充電站建設的補助資金。此舉不僅貫徹其競選承諾，更被外界認為是在政策面上進一步鞏固美國社會對傳統燃油車與汽車的深度依賴，對電動車產業發展與大眾運輸轉型帶來重大變數。",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "publishedAt": "2026-12-20T13:00:00.000Z",
+      "score": 44,
+      "tags": [
+        "電動車",
+        "美國政治",
+        "川普",
+        "交通運輸",
+        "能源政策"
+      ]
+    },
+    {
+      "rank": 4,
+      "source": "Ars Technica",
+      "originalTitle": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "translatedTitle": "2026年極端高溫與暴風雨頻傳：聖嬰現象只是部分原因",
+      "summaryZh": "根據 Ars Technica 報導，2026 年全球地表平均氣溫比工業化前水準高出攝氏 2 度以上，創下單月歷史新紀錄。科學家指出，除了聖嬰現象的影響外，還有其他關鍵因素共同推動了今年的異常高溫與劇烈天災，顯示全球氣候變遷的局勢更加嚴峻。",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "publishedAt": "2026-12-20T12:05:36.000Z",
+      "score": 43,
+      "tags": [
+        "氣候變遷",
+        "聖嬰現象",
+        "全球暖化",
+        "極端氣候"
+      ]
+    },
+    {
+      "rank": 5,
+      "source": "Hacker News",
+      "originalTitle": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "translatedTitle": "自由能原理：大腦運作的統一理論？",
+      "summaryZh": "這篇 2010 年發表的經典論文探討了神經科學中的「自由能原理」，提出大腦運作的統一理論框架。該理論認為大腦的主要功能是將預測誤差與自由能降到最低，以此解釋感知、學習與行動等認知機制，引發技術與學術社群的廣泛討論。",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "publishedAt": "2026-12-20T15:23:44.000Z",
+      "score": 42,
+      "tags": [
+        "神經科學",
+        "大腦理論",
+        "人工智慧",
+        "認知科學"
+      ]
+    }
+  ]
+}
