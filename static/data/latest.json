@@ -1,87 +1,90 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T09:01:07+08:00",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T11:11:19+08:00",
   "items": [
     {
       "rank": 1,
       "source": "The Verge",
-      "originalTitle": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "translatedTitle": "OpenAI 宣稱成功破解數學界世紀難題「貝克與斯溫納頓-戴爾猜想」",
-      "summaryZh": "OpenAI 團隊在社群平台發文透露，已在其線上數學成果庫進行重大更新，宣稱成功破解數學界知名的七大千禧年大獎問題之一「貝克與斯溫納頓-戴爾猜想（Birch and Swinnerton-Dyer conjecture）」。這項難題困擾全球頂尖數學家數十年之久。若經學界正式驗證，將成為人工智慧在數學領域又一項顛覆性的重大突破，也凸顯出 AI 技術正以極快速度衝擊傳統科學研究。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "publishedAt": "2026-12-20T11:59:15.000Z",
-      "score": 57,
+      "originalTitle": "Nvidia scandal propels Congress to crack down on chip exports",
+      "translatedTitle": "NVIDIA 晶片安全醜聞延燒，美國國會跨黨派三讀通過晶片出口管制法案",
+      "summaryZh": "受 NVIDIA 近期爆發的重大安全醜聞影響，美國國會跨黨派展現高度共識，迅速將三項晶片出口管制法案送交總統川普簽署。這些法案包含「AI OVERWATCH Act」、「MATCH Act」及「Chip Security Act」，旨在強化國會對 AI 晶片出口的監督權，並進一步緊縮晶片製造設備的出口限制。",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "publishedAt": "2026-12-21T23:05:26.000Z",
+      "score": 87,
       "tags": [
-        "OpenAI",
-        "AI",
-        "人工智慧",
-        "數學",
-        "千禧年大獎問題"
+        "NVIDIA",
+        "美國國會",
+        "晶片出口",
+        "半導體",
+        "AI 政策"
       ]
     },
     {
       "rank": 2,
-      "source": "Hacker News",
-      "originalTitle": "Eating blueberries increases blood flow to brain regions linked to cognition",
-      "translatedTitle": "研究指出：食用藍莓能增加大腦認知相關區域的血流量",
-      "summaryZh": "根據堪薩斯大學醫學中心的研究顯示，食用藍莓有助於促進大腦中與認知功能相關區域的血液循環。這項發現為日常飲食與大腦健康的關聯提供了進一步的科學依據，吸引了許多關注健康與營養的科技與醫學社群討論。",
-      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-      "publishedAt": "2026-12-20T16:57:50.000Z",
-      "score": 44,
+      "source": "The Verge",
+      "originalTitle": "Anthropic debuts new models with controversial restrictions on AI research",
+      "translatedTitle": "Anthropic 發表全新 Claude 5.6 模型，但限制 AI 研發應用的政策引發爭議",
+      "summaryZh": "AI 新創公司 Anthropic 推出全新的 Claude Opus 5.6 與 Claude Sonnet 5.6 模型，主打更聰明的日常程式開發與專業工作能力。然而，業界關注的焦點在於其引發爭議的新政策：Anthropic 宣布擴大安全防護機制，自新模型起，全面禁止 Claude 協助大型語言模型最前端的預訓練（pretraining）等相關 AI 研究，這項史無前例的限制引發了外界熱烈討論。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "publishedAt": "2026-12-21T19:00:00.000Z",
+      "score": 76,
       "tags": [
-        "健康科技",
-        "大腦保健",
-        "飲食營養",
-        "科學研究"
+        "Anthropic",
+        "Claude",
+        "人工智慧",
+        "AI 模型",
+        "資安防護"
       ]
     },
     {
       "rank": 3,
-      "source": "The Verge",
-      "originalTitle": "The US is supercharging car dependency",
-      "translatedTitle": "美國政策轉向：川普簽署行政命令凍結電動車充電站聯邦補助，加劇汽車依賴",
-      "summaryZh": "外媒報導指出，美國總統當選人川普在展開第二任期之際，迅速簽署名為「釋放美國能源」的行政命令，正式停止聯邦政府對電動車充電站建設的補助資金。此舉不僅貫徹其競選承諾，更被外界認為是在政策面上進一步鞏固美國社會對傳統燃油車與汽車的深度依賴，對電動車產業發展與大眾運輸轉型帶來重大變數。",
-      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
-      "publishedAt": "2026-12-20T13:00:00.000Z",
-      "score": 44,
+      "source": "MIT Technology Review",
+      "originalTitle": "Why biologists sense an AI reckoning ahead",
+      "translatedTitle": "生物學界迎向AI震撼彈：Anthropic讓Claude自主提出數百項科學假設",
+      "summaryZh": "根據《MIT Technology Review》報導，AI正準備為生物學界帶來重大變革。Anthropic上週發表了超過250項由AI生成的科學假設，涵蓋鯊魚基因與自體免疫疾病等領域。這些未經證實的假說是由Claude分析現有基因體數據後產物，顯示AI在生命科學研究上的應用正跨入新階段，引發生物學家的關注與討論。",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "publishedAt": "2026-12-21T19:26:41.000Z",
+      "score": 75,
       "tags": [
-        "電動車",
-        "美國政治",
-        "川普",
-        "交通運輸",
-        "能源政策"
+        "AI",
+        "Anthropic",
+        "Claude",
+        "生物科技",
+        "科學研究"
       ]
     },
     {
       "rank": 4,
-      "source": "Ars Technica",
-      "originalTitle": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-      "translatedTitle": "2026年極端高溫與暴風雨頻傳：聖嬰現象只是部分原因",
-      "summaryZh": "根據 Ars Technica 報導，2026 年全球地表平均氣溫比工業化前水準高出攝氏 2 度以上，創下單月歷史新紀錄。科學家指出，除了聖嬰現象的影響外，還有其他關鍵因素共同推動了今年的異常高溫與劇烈天災，顯示全球氣候變遷的局勢更加嚴峻。",
-      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-      "publishedAt": "2026-12-20T12:05:36.000Z",
-      "score": 43,
+      "source": "The Verge",
+      "originalTitle": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "translatedTitle": "Coinbase 第三方身分驗證供應商遭駭，部分用戶個資外洩",
+      "summaryZh": "加密貨幣交易所 Coinbase 證實，其第三方身分驗證供應商 Au10tix 的系統漏洞遭到駭客入侵，導致少數用戶的姓名、生日與政府身分證件號碼等個資外洩。Coinbase 強調，外洩資料不包含社群安全碼、銀行帳戶或登入密碼等核心資訊，但仍警告用戶須嚴防有心人士利用這些資料進行身分冒用或發動更逼真的釣魚攻擊。",
+      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "publishedAt": "2026-12-21T17:22:16.000Z",
+      "score": 66,
       "tags": [
-        "氣候變遷",
-        "聖嬰現象",
-        "全球暖化",
-        "極端氣候"
+        "Coinbase",
+        "資安漏洞",
+        "個資外洩",
+        "加密貨幣",
+        "網路釣魚"
       ]
     },
     {
       "rank": 5,
-      "source": "Hacker News",
-      "originalTitle": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "translatedTitle": "自由能原理：大腦運作的統一理論？",
-      "summaryZh": "這篇 2010 年發表的經典論文探討了神經科學中的「自由能原理」，提出大腦運作的統一理論框架。該理論認為大腦的主要功能是將預測誤差與自由能降到最低，以此解釋感知、學習與行動等認知機制，引發技術與學術社群的廣泛討論。",
-      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "publishedAt": "2026-12-20T15:23:44.000Z",
-      "score": 42,
+      "source": "Ars Technica",
+      "originalTitle": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "translatedTitle": "EFF 推出全新瀏覽器擴充功能，助 Google 與 Bing 搜尋結果回歸純文字連結",
+      "summaryZh": "電子前哨基金會（EFF）推出一款全新的瀏覽器擴充功能，能有效去除 Google 與 Bing 搜尋引擎中的 AI 生成摘要，讓使用者找回過去單純、只保留實用網址連結的搜尋體驗，同時避開不必要的干擾與 AI 資訊氾濫。",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "publishedAt": "2026-12-21T22:11:56.000Z",
+      "score": 63,
       "tags": [
-        "神經科學",
-        "大腦理論",
-        "人工智慧",
-        "認知科學"
+        "EFF",
+        "Google",
+        "Bing",
+        "瀏覽器擴充功能",
+        "人工智慧"
       ]
     }
   ]

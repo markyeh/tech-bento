@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tech-bento - 2026/12/21</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", sans-serif; background: #f5f5f5; color: #333; line-height: 1.6; }
+    .container { max-width: 920px; margin: 0 auto; padding: 24px; }
+    .header { padding: 24px 0; border-bottom: 1px solid #ddd; margin-bottom: 24px; }
+    h1 { font-size: 2rem; margin-bottom: 8px; }
+    .date-info { color: #999; font-size: 0.95rem; }
+    .news-list { display: grid; gap: 14px; }
+    .news-card { display: grid; grid-template-columns: 76px 1fr; gap: 20px; padding: 20px; background: white; border: 1px solid #e0e0e0; border-radius: 8px; }
+    .rank { font-size: 1.8rem; font-weight: 800; color: #ff6b6b; line-height: 1; }
+    .content { min-width: 0; }
+    h2 { font-size: 1.3rem; margin-bottom: 12px; line-height: 1.3; }
+    .content p { margin: 12px 0; color: #666; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+    .tags span { padding: 4px 9px; background: #f0f0f0; color: #ff6b6b; border-radius: 999px; font-size: 0.85rem; font-weight: 700; }
+    .meta { display: flex; flex-wrap: wrap; gap: 18px; margin: 12px 0; font-size: 0.9rem; color: #999; }
+    .read-link { display: inline-block; margin-top: 12px; padding: 8px 16px; background: #ff6b6b; color: white; text-decoration: none; border-radius: 6px; font-weight: 700; }
+    .read-link:hover { background: #ff5252; }
+    @media (max-width: 640px) {
+      .container { padding: 16px; }
+      .news-card { grid-template-columns: 1fr; gap: 12px; padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>tech-bento</h1>
+      <div class="date-info">2026/12/21 - Top 5 科技新聞</div>
+    </div>
+    <section class="news-list">
+      
+    <article class="news-card">
+      <div class="rank">#1</div>
+      <div class="content">
+        <h2>NVIDIA 晶片安全醜聞延燒，美國國會跨黨派三讀通過晶片出口管制法案</h2>
+        <p>受 NVIDIA 近期爆發的重大安全醜聞影響，美國國會跨黨派展現高度共識，迅速將三項晶片出口管制法案送交總統川普簽署。這些法案包含「AI OVERWATCH Act」、「MATCH Act」及「Chip Security Act」，旨在強化國會對 AI 晶片出口的監督權，並進一步緊縮晶片製造設備的出口限制。</p>
+        <div class="tags"><span>NVIDIA</span><span>美國國會</span><span>晶片出口</span><span>半導體</span><span>AI 政策</span></div>
+        <div class="meta">
+          <span>來源：The Verge</span>
+          <span>發布時間：2026/12/22 07:05</span>
+        </div>
+        <a class="read-link" href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#2</div>
+      <div class="content">
+        <h2>Anthropic 發表全新 Claude 5.6 模型，但限制 AI 研發應用的政策引發爭議</h2>
+        <p>AI 新創公司 Anthropic 推出全新的 Claude Opus 5.6 與 Claude Sonnet 5.6 模型，主打更聰明的日常程式開發與專業工作能力。然而，業界關注的焦點在於其引發爭議的新政策：Anthropic 宣布擴大安全防護機制，自新模型起，全面禁止 Claude 協助大型語言模型最前端的預訓練（pretraining）等相關 AI 研究，這項史無前例的限制引發了外界熱烈討論。</p>
+        <div class="tags"><span>Anthropic</span><span>Claude</span><span>人工智慧</span><span>AI 模型</span><span>資安防護</span></div>
+        <div class="meta">
+          <span>來源：The Verge</span>
+          <span>發布時間：2026/12/22 03:00</span>
+        </div>
+        <a class="read-link" href="https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#3</div>
+      <div class="content">
+        <h2>生物學界迎向AI震撼彈：Anthropic讓Claude自主提出數百項科學假設</h2>
+        <p>根據《MIT Technology Review》報導，AI正準備為生物學界帶來重大變革。Anthropic上週發表了超過250項由AI生成的科學假設，涵蓋鯊魚基因與自體免疫疾病等領域。這些未經證實的假說是由Claude分析現有基因體數據後產物，顯示AI在生命科學研究上的應用正跨入新階段，引發生物學家的關注與討論。</p>
+        <div class="tags"><span>AI</span><span>Anthropic</span><span>Claude</span><span>生物科技</span><span>科學研究</span></div>
+        <div class="meta">
+          <span>來源：MIT Technology Review</span>
+          <span>發布時間：2026/12/22 03:26</span>
+        </div>
+        <a class="read-link" href="https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#4</div>
+      <div class="content">
+        <h2>Coinbase 第三方身分驗證供應商遭駭，部分用戶個資外洩</h2>
+        <p>加密貨幣交易所 Coinbase 證實，其第三方身分驗證供應商 Au10tix 的系統漏洞遭到駭客入侵，導致少數用戶的姓名、生日與政府身分證件號碼等個資外洩。Coinbase 強調，外洩資料不包含社群安全碼、銀行帳戶或登入密碼等核心資訊，但仍警告用戶須嚴防有心人士利用這些資料進行身分冒用或發動更逼真的釣魚攻擊。</p>
+        <div class="tags"><span>Coinbase</span><span>資安漏洞</span><span>個資外洩</span><span>加密貨幣</span><span>網路釣魚</span></div>
+        <div class="meta">
+          <span>來源：The Verge</span>
+          <span>發布時間：2026/12/22 01:22</span>
+        </div>
+        <a class="read-link" href="https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#5</div>
+      <div class="content">
+        <h2>EFF 推出全新瀏覽器擴充功能，助 Google 與 Bing 搜尋結果回歸純文字連結</h2>
+        <p>電子前哨基金會（EFF）推出一款全新的瀏覽器擴充功能，能有效去除 Google 與 Bing 搜尋引擎中的 AI 生成摘要，讓使用者找回過去單純、只保留實用網址連結的搜尋體驗，同時避開不必要的干擾與 AI 資訊氾濫。</p>
+        <div class="tags"><span>EFF</span><span>Google</span><span>Bing</span><span>瀏覽器擴充功能</span><span>人工智慧</span></div>
+        <div class="meta">
+          <span>來源：Ars Technica</span>
+          <span>發布時間：2026/12/22 06:11</span>
+        </div>
+        <a class="read-link" href="https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    </section>
+  </div>
+</body>
+</html>
