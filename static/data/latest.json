@@ -1,90 +1,84 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T11:11:19+08:00",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T10:01:05+08:00",
   "items": [
     {
       "rank": 1,
       "source": "The Verge",
-      "originalTitle": "Nvidia scandal propels Congress to crack down on chip exports",
-      "translatedTitle": "NVIDIA 晶片安全醜聞延燒，美國國會跨黨派三讀通過晶片出口管制法案",
-      "summaryZh": "受 NVIDIA 近期爆發的重大安全醜聞影響，美國國會跨黨派展現高度共識，迅速將三項晶片出口管制法案送交總統川普簽署。這些法案包含「AI OVERWATCH Act」、「MATCH Act」及「Chip Security Act」，旨在強化國會對 AI 晶片出口的監督權，並進一步緊縮晶片製造設備的出口限制。",
-      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "publishedAt": "2026-12-21T23:05:26.000Z",
-      "score": 87,
+      "originalTitle": "Mathematicians challenge OpenAI to show its receipts",
+      "translatedTitle": "數學界質疑 OpenAI 與 Anthropic：要求公開 AI 解題過程與完整細節",
+      "summaryZh": "OpenAI 與 Anthropic 近期宣佈解決了多項世界級數學難題，但兩家公司卻未遵循數學界「公開推導過程」的基本原則，甚至透過低調的網站更新發布重大成果。這種作法讓數學家們無所適從，難以驗證其真實性與實際意涵。對此，數學界已向 OpenAI 提出挑戰，要求其拿出具體證明與研究細節。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "publishedAt": "2026-12-22T19:43:10.000Z",
+      "score": 78,
       "tags": [
-        "NVIDIA",
-        "美國國會",
-        "晶片出口",
-        "半導體",
-        "AI 政策"
+        "OpenAI",
+        "Anthropic",
+        "人工智慧",
+        "數學界"
       ]
     },
     {
       "rank": 2,
-      "source": "The Verge",
-      "originalTitle": "Anthropic debuts new models with controversial restrictions on AI research",
-      "translatedTitle": "Anthropic 發表全新 Claude 5.6 模型，但限制 AI 研發應用的政策引發爭議",
-      "summaryZh": "AI 新創公司 Anthropic 推出全新的 Claude Opus 5.6 與 Claude Sonnet 5.6 模型，主打更聰明的日常程式開發與專業工作能力。然而，業界關注的焦點在於其引發爭議的新政策：Anthropic 宣布擴大安全防護機制，自新模型起，全面禁止 Claude 協助大型語言模型最前端的預訓練（pretraining）等相關 AI 研究，這項史無前例的限制引發了外界熱烈討論。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "publishedAt": "2026-12-21T19:00:00.000Z",
-      "score": 76,
+      "source": "Hacker News",
+      "originalTitle": "An update on OpenAI's approach to safety cases",
+      "translatedTitle": "OpenAI 公布最新安全評估與防護機制進展",
+      "summaryZh": "人工智慧研發商 OpenAI 近期針對其安全案例（Safety Cases）的做法發布最新更新。此更新主要闡述 OpenAI 如何在模型開發過程中，系統性地評估、預防與降低潛在風險，確保強大 AI 系統的安全性與透明度，藉此回應外界對前瞻 AI 技術治理的關注。",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "publishedAt": "2026-12-22T22:40:46.000Z",
+      "score": 63,
       "tags": [
-        "Anthropic",
-        "Claude",
-        "人工智慧",
-        "AI 模型",
-        "資安防護"
+        "OpenAI",
+        "AI 安全",
+        "人工智慧"
       ]
     },
     {
       "rank": 3,
-      "source": "MIT Technology Review",
-      "originalTitle": "Why biologists sense an AI reckoning ahead",
-      "translatedTitle": "生物學界迎向AI震撼彈：Anthropic讓Claude自主提出數百項科學假設",
-      "summaryZh": "根據《MIT Technology Review》報導，AI正準備為生物學界帶來重大變革。Anthropic上週發表了超過250項由AI生成的科學假設，涵蓋鯊魚基因與自體免疫疾病等領域。這些未經證實的假說是由Claude分析現有基因體數據後產物，顯示AI在生命科學研究上的應用正跨入新階段，引發生物學家的關注與討論。",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "publishedAt": "2026-12-21T19:26:41.000Z",
-      "score": 75,
+      "source": "Ars Technica",
+      "originalTitle": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "translatedTitle": "SpaceX 在德州泥灘地成功奪下火箭界的「聖杯」",
+      "summaryZh": "SpaceX 近期在南德州的泥灘地上，成功達成一項備受矚目的火箭回收或捕捉技術里程碑，被外媒形容為奪下了火箭工程領域的「聖杯」。這項突破展現了其在下一代太空發射系統上的關鍵進展，進一步推進了可重複使用火箭的發展進程。",
+      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "publishedAt": "2026-12-22T22:30:19.000Z",
+      "score": 63,
       "tags": [
-        "AI",
-        "Anthropic",
-        "Claude",
-        "生物科技",
-        "科學研究"
+        "SpaceX",
+        "火箭",
+        "航太科技",
+        "科技發展"
       ]
     },
     {
       "rank": 4,
       "source": "The Verge",
-      "originalTitle": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "translatedTitle": "Coinbase 第三方身分驗證供應商遭駭，部分用戶個資外洩",
-      "summaryZh": "加密貨幣交易所 Coinbase 證實，其第三方身分驗證供應商 Au10tix 的系統漏洞遭到駭客入侵，導致少數用戶的姓名、生日與政府身分證件號碼等個資外洩。Coinbase 強調，外洩資料不包含社群安全碼、銀行帳戶或登入密碼等核心資訊，但仍警告用戶須嚴防有心人士利用這些資料進行身分冒用或發動更逼真的釣魚攻擊。",
-      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-      "publishedAt": "2026-12-21T17:22:16.000Z",
-      "score": 66,
+      "originalTitle": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "translatedTitle": "微軟 Xbox 服務全球大當機已修復，官方證實雲端伺服器出包",
+      "summaryZh": "微軟的 Xbox Live 服務稍早傳出全球性重大當機，導致許多玩家無法登入帳號與遊玩遊戲。災情發生後，微軟官方團隊隨即展開調查並進行搶修。微軟技術長 Scott Van Vliet 隨後證實，問題源自於執行 Xbox 服務的雲端伺服器異常。經過數小時的修復作業，官方已宣佈所有異常狀況皆已排除，各項服務目前皆已恢復正常運作。",
+      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "publishedAt": "2026-12-22T19:33:44.000Z",
+      "score": 62,
       "tags": [
-        "Coinbase",
-        "資安漏洞",
-        "個資外洩",
-        "加密貨幣",
-        "網路釣魚"
+        "Microsoft",
+        "Xbox",
+        "Xbox Live",
+        "雲端服務"
       ]
     },
     {
       "rank": 5,
-      "source": "Ars Technica",
-      "originalTitle": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "translatedTitle": "EFF 推出全新瀏覽器擴充功能，助 Google 與 Bing 搜尋結果回歸純文字連結",
-      "summaryZh": "電子前哨基金會（EFF）推出一款全新的瀏覽器擴充功能，能有效去除 Google 與 Bing 搜尋引擎中的 AI 生成摘要，讓使用者找回過去單純、只保留實用網址連結的搜尋體驗，同時避開不必要的干擾與 AI 資訊氾濫。",
-      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "publishedAt": "2026-12-21T22:11:56.000Z",
-      "score": 63,
+      "source": "The Verge",
+      "originalTitle": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "translatedTitle": "Google 坦承：AI 搜尋功能導致網站瀏覽流量顯著下滑",
+      "summaryZh": "Google 官方在一篇後來遭到刪除的雲端部門部落格文章中坦承，AI 搜尋功能的導入，使得點擊原始資料來源網站的人數「大幅減少」。Google 代表指出，過去二十五年間，搜尋引擎爬蟲索引網頁並導流至來源網站的模式已不復存在，而絕大多數的網站架構根本無法因應這項轉變，這也凸顯出 AI 搜尋對內容創辦者與網路媒體帶來的流量衝擊。",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "publishedAt": "2026-12-22T13:27:18.000Z",
+      "score": 55,
       "tags": [
-        "EFF",
         "Google",
-        "Bing",
-        "瀏覽器擴充功能",
-        "人工智慧"
+        "AI",
+        "SEO",
+        "流量"
       ]
     }
   ]
