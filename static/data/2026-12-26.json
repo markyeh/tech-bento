@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T10:04:30+08:00",
+  "items": [
+    {
+      "rank": 1,
+      "source": "Hacker News",
+      "originalTitle": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "translatedTitle": "Google 如何運用 ADK 與 MCP 建構資料中心供應鏈 AI 平台",
+      "summaryZh": "Google 官方近期公開分享了如何利用自家開發工具包（ADK）與模型上下文協定（MCP），打造針對資料中心供應鏈管理的 AI 平台。這項技術整合有助於優化硬體設備的調度與物流追蹤，提升整體基礎設施的營運效率與應變能力，滿足日益增長的 AI 算力需求。",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "publishedAt": "2026-12-25T17:35:19.000Z",
+      "score": 68,
+      "tags": [
+        "Google",
+        "AI",
+        "資料中心",
+        "供應鏈",
+        "ADK",
+        "MCP"
+      ]
+    },
+    {
+      "rank": 2,
+      "source": "Hacker News",
+      "originalTitle": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "translatedTitle": "Anthropic 員工證實 Opus 5.6 對規則與安全機制的過度敏感現象",
+      "summaryZh": "根據 Hacker News 上的討論與 Anthropic 員工的說法，新一代 AI 模型 Opus 5.6 在處理規則和安全護欄時，表現出類似「偏執」的過度嚴格反應。這項現象引發了開發者社群對大型語言模型行為控制與極端合規性的關注。",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "publishedAt": "2026-12-25T19:58:31.000Z",
+      "score": 60,
+      "tags": [
+        "Anthropic",
+        "Opus 5.6",
+        "AI 安全",
+        "Hacker News"
+      ]
+    },
+    {
+      "rank": 3,
+      "source": "The Verge",
+      "originalTitle": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "translatedTitle": "Meta Instagram 負責人 Adam Mosseri 的 300 美元特調 Negroni 調酒實測",
+      "summaryZh": "Instagram 負責人 Adam Mosseri 日前在限時動態分享了一款改良版的經典調酒 Negroni。傳統 Negroni 僅需琴酒、甜苦艾酒與金巴利等三種簡單材料，但 Mosseri 的版本卻多達七種原料且未含金巴利，成本高達 300 美元。經外媒實際品嚐後，發現這款高價特調的口感意外地相當出色。",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "publishedAt": "2026-12-25T13:00:00.000Z",
+      "score": 55,
+      "tags": [
+        "Meta",
+        "Instagram",
+        "Adam Mosseri",
+        "生活科技"
+      ]
+    },
+    {
+      "rank": 4,
+      "source": "Hacker News",
+      "originalTitle": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "translatedTitle": "Hacker News 熱議：Anthropic 是否使用用戶選擇退出（opt-out）的 Claude 互動數據來建構強化學習環境？",
+      "summaryZh": "知名論壇 Hacker News 出現一則引起社群關注的討論，聚焦於 AI 巨頭 Anthropic 是否有使用用戶明確表示選擇退出（opt-out）的 Claude 互動歷程與數據，來作為訓練模型與建構強化學習（RL）環境之用。這項議題再度引發開發者與科技社群對於 AI 企業在用戶隱私、數據收集透明度以及資料二次利用等方面的關注與隱私疑慮。",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "publishedAt": "2026-12-25T15:34:21.000Z",
+      "score": 50,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI",
+        "機器學習",
+        "資訊安全"
+      ]
+    },
+    {
+      "rank": 5,
+      "source": "Hacker News",
+      "originalTitle": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "translatedTitle": "Daedlock 推出 Hyperbox：支援 Linux、macOS 與 Windows 的極速電子郵件客戶端",
+      "summaryZh": "開發者 Daedlock 近期在 Hacker News 上發表名為 Hyperbox 的全新電子郵件客戶端軟體。該軟體主打極高的執行速度，並同時跨平台支援 Linux、macOS 以及 Windows 作業系統，吸引了許多技術社群使用者的關注與討論。",
+      "url": "https://github.com/daedlock/hyperbox",
+      "publishedAt": "2026-12-25T20:26:59.000Z",
+      "score": 46,
+      "tags": [
+        "開源專案",
+        "軟體開發",
+        "電子郵件",
+        "跨平台"
+      ]
+    }
+  ]
+}
