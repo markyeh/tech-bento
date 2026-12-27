@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T09:14:22+08:00",
+  "items": [
+    {
+      "rank": 1,
+      "source": "Hacker News",
+      "originalTitle": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+      "translatedTitle": "WholeChip 專案亮相：基於 Swift Metal 4.1 實現 FP8 模型訓練，效能超越 MLX 達兩倍以上",
+      "summaryZh": "開發者在 Hacker News 平台上發表名為 WholeChip 的開源專案，利用 Apple 的 Swift 與 Metal 4.1 技術，實現了 FP8 資料格式的機器學習訓練。根據實測數據，其效能比現有的 MLX 框架快上 2.1 到 2.4 倍，同時也具備 M6 晶片的探測能力，為 Apple Silicon 平台的 AI 運算效能帶來顯著突破。",
+      "url": "https://github.com/RavenscarAI/WholeChip",
+      "publishedAt": "2026-12-26T21:03:07.000Z",
+      "score": 70,
+      "tags": [
+        "Apple Silicon",
+        "Swift",
+        "Metal",
+        "機器學習",
+        "開源專案"
+      ]
+    },
+    {
+      "rank": 2,
+      "source": "The Verge",
+      "originalTitle": "One company says Congress just gave it a green light for deep-sea mining",
+      "translatedTitle": "川普政府核准深海採礦計畫，引發國際爭議與法規攻防",
+      "summaryZh": "川普政府近期正式認證了一項深海採礦計畫，引發民主黨及國際社會批評，認為此舉破壞了正在進行中的全球規範制定。獲得認證的 The Metals Company（TMC）則指出，美國國會新通過的跨黨派基礎建設法案，將使未來政府更難撤銷川普政府所核發的採礦許可，為深海採礦商業化鋪路。",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "publishedAt": "2026-12-26T13:00:00.000Z",
+      "score": 56,
+      "tags": [
+        "深海採礦",
+        "川普政府",
+        "The Metals Company",
+        "美國政治",
+        "基礎建設"
+      ]
+    },
+    {
+      "rank": 3,
+      "source": "Hacker News",
+      "originalTitle": "US bill would require identity checks to download certain AI models",
+      "translatedTitle": "美國擬立法要求下載特定 AI 模型須進行身份驗證",
+      "summaryZh": "美國國會研擬一項新法案，未來若要下載特定的人工智慧模型，使用者將必須通過身份驗證。這項措施旨在加強對高風險 AI 技術的監管與安全性審查，引發科技界對隱私及開源技術發展的關注。",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "publishedAt": "2026-12-26T23:38:35.000Z",
+      "score": 50,
+      "tags": [
+        "AI",
+        "資訊安全",
+        "美國法規"
+      ]
+    },
+    {
+      "rank": 4,
+      "source": "Hacker News",
+      "originalTitle": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "translatedTitle": "Proxmox VE 漏洞曝光：容器終端機使用者恐取得主機 root 權限",
+      "summaryZh": "資安研究人員揭露熱門虛擬化平台 Proxmox VE 存在安全漏洞（編號 CVE-2026-157312）。攻擊者若利用該漏洞，可能透過 SpiceTerm 終端機繞過權限限制，讓容器內的普通使用者直接在宿主機（Host）上以 root 最高權限執行任意指令，對伺服器安全構成嚴重威脅，建議相關管理者盡速關注並修補。",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "publishedAt": "2026-12-26T17:35:31.000Z",
+      "score": 44,
+      "tags": [
+        "Proxmox VE",
+        "資安漏洞",
+        "CVE-2026-157312",
+        "資訊安全"
+      ]
+    },
+    {
+      "rank": 5,
+      "source": "Hacker News",
+      "originalTitle": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "translatedTitle": "開源模型追趕前沿 AI 技術：筆電級大小的強大模型在 11 個月後登場",
+      "summaryZh": "最新產業數據顯示，具備前沿水準的開源 AI 模型，大約在頂級閉源系統推出後的 11 個月內，就能縮小技術差距，並達到可在筆記型電腦上運行的輕量化規模，顯示開源社群追趕頂尖技術的速度持續加快。",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "publishedAt": "2026-12-26T16:19:19.000Z",
+      "score": 43,
+      "tags": [
+        "AI",
+        "Open Source",
+        "OpenAI",
+        "Gemini"
+      ]
+    }
+  ]
+}

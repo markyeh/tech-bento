@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tech-bento - 2026/12/26</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", sans-serif; background: #f5f5f5; color: #333; line-height: 1.6; }
+    .container { max-width: 920px; margin: 0 auto; padding: 24px; }
+    .header { padding: 24px 0; border-bottom: 1px solid #ddd; margin-bottom: 24px; }
+    h1 { font-size: 2rem; margin-bottom: 8px; }
+    .date-info { color: #999; font-size: 0.95rem; }
+    .news-list { display: grid; gap: 14px; }
+    .news-card { display: grid; grid-template-columns: 76px 1fr; gap: 20px; padding: 20px; background: white; border: 1px solid #e0e0e0; border-radius: 8px; }
+    .rank { font-size: 1.8rem; font-weight: 800; color: #ff6b6b; line-height: 1; }
+    .content { min-width: 0; }
+    h2 { font-size: 1.3rem; margin-bottom: 12px; line-height: 1.3; }
+    .content p { margin: 12px 0; color: #666; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+    .tags span { padding: 4px 9px; background: #f0f0f0; color: #ff6b6b; border-radius: 999px; font-size: 0.85rem; font-weight: 700; }
+    .meta { display: flex; flex-wrap: wrap; gap: 18px; margin: 12px 0; font-size: 0.9rem; color: #999; }
+    .read-link { display: inline-block; margin-top: 12px; padding: 8px 16px; background: #ff6b6b; color: white; text-decoration: none; border-radius: 6px; font-weight: 700; }
+    .read-link:hover { background: #ff5252; }
+    @media (max-width: 640px) {
+      .container { padding: 16px; }
+      .news-card { grid-template-columns: 1fr; gap: 12px; padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>tech-bento</h1>
+      <div class="date-info">2026/12/26 - Top 5 科技新聞</div>
+    </div>
+    <section class="news-list">
+      
+    <article class="news-card">
+      <div class="rank">#1</div>
+      <div class="content">
+        <h2>WholeChip 專案亮相：基於 Swift Metal 4.1 實現 FP8 模型訓練，效能超越 MLX 達兩倍以上</h2>
+        <p>開發者在 Hacker News 平台上發表名為 WholeChip 的開源專案，利用 Apple 的 Swift 與 Metal 4.1 技術，實現了 FP8 資料格式的機器學習訓練。根據實測數據，其效能比現有的 MLX 框架快上 2.1 到 2.4 倍，同時也具備 M6 晶片的探測能力，為 Apple Silicon 平台的 AI 運算效能帶來顯著突破。</p>
+        <div class="tags"><span>Apple Silicon</span><span>Swift</span><span>Metal</span><span>機器學習</span><span>開源專案</span></div>
+        <div class="meta">
+          <span>來源：Hacker News</span>
+          <span>發布時間：2026/12/27 05:03</span>
+        </div>
+        <a class="read-link" href="https://github.com/RavenscarAI/WholeChip" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#2</div>
+      <div class="content">
+        <h2>川普政府核准深海採礦計畫，引發國際爭議與法規攻防</h2>
+        <p>川普政府近期正式認證了一項深海採礦計畫，引發民主黨及國際社會批評，認為此舉破壞了正在進行中的全球規範制定。獲得認證的 The Metals Company（TMC）則指出，美國國會新通過的跨黨派基礎建設法案，將使未來政府更難撤銷川普政府所核發的採礦許可，為深海採礦商業化鋪路。</p>
+        <div class="tags"><span>深海採礦</span><span>川普政府</span><span>The Metals Company</span><span>美國政治</span><span>基礎建設</span></div>
+        <div class="meta">
+          <span>來源：The Verge</span>
+          <span>發布時間：2026/12/26 21:00</span>
+        </div>
+        <a class="read-link" href="https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#3</div>
+      <div class="content">
+        <h2>美國擬立法要求下載特定 AI 模型須進行身份驗證</h2>
+        <p>美國國會研擬一項新法案，未來若要下載特定的人工智慧模型，使用者將必須通過身份驗證。這項措施旨在加強對高風險 AI 技術的監管與安全性審查，引發科技界對隱私及開源技術發展的關注。</p>
+        <div class="tags"><span>AI</span><span>資訊安全</span><span>美國法規</span></div>
+        <div class="meta">
+          <span>來源：Hacker News</span>
+          <span>發布時間：2026/12/27 07:38</span>
+        </div>
+        <a class="read-link" href="https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#4</div>
+      <div class="content">
+        <h2>Proxmox VE 漏洞曝光：容器終端機使用者恐取得主機 root 權限</h2>
+        <p>資安研究人員揭露熱門虛擬化平台 Proxmox VE 存在安全漏洞（編號 CVE-2026-157312）。攻擊者若利用該漏洞，可能透過 SpiceTerm 終端機繞過權限限制，讓容器內的普通使用者直接在宿主機（Host）上以 root 最高權限執行任意指令，對伺服器安全構成嚴重威脅，建議相關管理者盡速關注並修補。</p>
+        <div class="tags"><span>Proxmox VE</span><span>資安漏洞</span><span>CVE-2026-157312</span><span>資訊安全</span></div>
+        <div class="meta">
+          <span>來源：Hacker News</span>
+          <span>發布時間：2026/12/27 01:35</span>
+        </div>
+        <a class="read-link" href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    <article class="news-card">
+      <div class="rank">#5</div>
+      <div class="content">
+        <h2>開源模型追趕前沿 AI 技術：筆電級大小的強大模型在 11 個月後登場</h2>
+        <p>最新產業數據顯示，具備前沿水準的開源 AI 模型，大約在頂級閉源系統推出後的 11 個月內，就能縮小技術差距，並達到可在筆記型電腦上運行的輕量化規模，顯示開源社群追趕頂尖技術的速度持續加快。</p>
+        <div class="tags"><span>AI</span><span>Open Source</span><span>OpenAI</span><span>Gemini</span></div>
+        <div class="meta">
+          <span>來源：Hacker News</span>
+          <span>發布時間：2026/12/27 00:19</span>
+        </div>
+        <a class="read-link" href="https://epoch.ai/data-insights/laptop-open-models-eci-gap" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      </div>
+    </article>
+  
+    </section>
+  </div>
+</body>
+</html>
