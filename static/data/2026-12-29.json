@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T12:10:17+08:00",
+  "items": [
+    {
+      "rank": 1,
+      "source": "The Verge",
+      "originalTitle": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "translatedTitle": "川普拒簽更嚴格的 AI 出口管制法案，但將讓其自動生效成為法律",
+      "summaryZh": "美國總統川普在社群平台表示，不會親自簽署旨在限制中國取得先進 AI 晶片的《2026年出口管制現代化法案》，批評該法案「誤導」且會嚴重損害美中關係，但他選擇不否決，讓法案自動生效。先前美國國會全票通過此法案，主要因應 AI 晶片走私疑慮及 NVIDIA 執行長黃仁勳涉入中國間諜案等爭議。新規將正式禁止向中國出售 NVIDIA 最先進的 Blackwell 晶片。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "publishedAt": "2026-12-28T15:13:10.000Z",
+      "score": 68,
+      "tags": [
+        "AI",
+        "NVIDIA",
+        "川普",
+        "美國晶片禁令",
+        "中國"
+      ]
+    },
+    {
+      "rank": 2,
+      "source": "The Verge",
+      "originalTitle": "The Pixel Tag is almost the best Android tracker around",
+      "translatedTitle": "Google 推出 Pixel Tag 智慧追蹤器：結合藍牙 6.0 與時尚設計搶攻 Android 市場",
+      "summaryZh": "Google 終於推出自家首款智慧追蹤器 Pixel Tag，比 Apple 的 AirTag 晚了多年才問世。雖然功能並未颠覆市場，但它採用了最新的藍牙 6.0 Channel Sounding 技術，並具備精美外型與強大功能，是 Android 用戶尋找追蹤器配件的不錯新選擇。",
+      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "score": 62,
+      "tags": [
+        "Google",
+        "Pixel Tag",
+        "Android",
+        "藍牙 6.0",
+        "智慧追蹤器"
+      ]
+    },
+    {
+      "rank": 3,
+      "source": "The Verge",
+      "originalTitle": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "translatedTitle": "知名學術出版商 Springer Nature 遭網路攻擊，旗下網站已癱瘓數日",
+      "summaryZh": "知名學術出版商 Springer Nature 於 12 月 24 日偵測到網路攻擊後，旗下包含 Nature 與 BioMed Central 等網站已連續癱瘓三天。官方表示為進行資安事件調查已主動暫停部分系統，目前尚無證據顯示客戶資料外泄。這起斷線事故導致研究人員暫時無法線上查閱 Nature 的大量同行評審論文。業者目前尚未對外做出進一步回應。",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "publishedAt": "2026-12-28T15:46:39.000Z",
+      "score": 54,
+      "tags": [
+        "資訊安全",
+        "網路攻擊",
+        "Springer Nature",
+        "學術研究"
+      ]
+    },
+    {
+      "rank": 4,
+      "source": "Ars Technica",
+      "originalTitle": "Big scientific publisher down for five days due to cybersecurity incident",
+      "translatedTitle": "知名學術出版商遭資安攻擊 官網及系統已癱瘓長達五天",
+      "summaryZh": "一家大型科學與學術出版商因遭受資安事件攻擊，導致官方網站與相關服務全面停擺已進入第五天。目前該公司尚未對外說明具體受害細節，也沒有公佈系統恢復正常運作的確切時程，影響範圍與後續發展仍待觀察。",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "publishedAt": "2026-12-28T15:13:05.000Z",
+      "score": 53,
+      "tags": [
+        "資安",
+        "網路攻擊",
+        "學術出版",
+        "資訊安全"
+      ]
+    },
+    {
+      "rank": 5,
+      "source": "Ars Technica",
+      "originalTitle": "2026 was the year that AI changed security forever",
+      "translatedTitle": "2026 年是人工智慧徹底翻轉資安防護關鍵的一年",
+      "summaryZh": "外媒 Ars Technica 回顧指出，2026 年是人工智慧徹底改變資安領域的重要轉折點。報導深入探討了 AI 在現代資安防禦機制中所扮演的角色，全面解析其中帶來的正面效益、潛在風險，以及市場上不可避免的行銷炒作現象。",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "publishedAt": "2026-12-28T13:00:38.000Z",
+      "score": 51,
+      "tags": [
+        "AI",
+        "資安",
+        "資訊安全"
+      ]
+    }
+  ]
+}
