@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T12:10:17+08:00",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T10:29:56+08:00",
   "items": [
     {
       "rank": 1,
       "source": "The Verge",
-      "originalTitle": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "translatedTitle": "川普拒簽更嚴格的 AI 出口管制法案，但將讓其自動生效成為法律",
-      "summaryZh": "美國總統川普在社群平台表示，不會親自簽署旨在限制中國取得先進 AI 晶片的《2026年出口管制現代化法案》，批評該法案「誤導」且會嚴重損害美中關係，但他選擇不否決，讓法案自動生效。先前美國國會全票通過此法案，主要因應 AI 晶片走私疑慮及 NVIDIA 執行長黃仁勳涉入中國間諜案等爭議。新規將正式禁止向中國出售 NVIDIA 最先進的 Blackwell 晶片。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "publishedAt": "2026-12-28T15:13:10.000Z",
-      "score": 68,
+      "originalTitle": "Claude’s office suite is a logical step toward workplace slopification",
+      "translatedTitle": "Anthropic 推出 Claude 辦公套件，外媒憂心加速職場「AI 垃圾化」",
+      "summaryZh": "AI 聊天機器人 Claude 近期推出整合文件、試算表與簡報等功能的辦公套件，讓使用者能直接在聊天介面旁建立與分享協作檔案。然而，科技媒體《The Verge》評論指出，這類將辦公工具深度結合生成式 AI 的設計，雖然看似便利，卻也可能助長大量低品質、罐頭式的 AI 內容充斥職場，引發外界對工作效率與內容氾濫的擔憂。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "score": 95,
       "tags": [
+        "Claude",
+        "Anthropic",
         "AI",
-        "NVIDIA",
-        "川普",
-        "美國晶片禁令",
-        "中國"
+        "辦公軟體"
       ]
     },
     {
       "rank": 2,
-      "source": "The Verge",
-      "originalTitle": "The Pixel Tag is almost the best Android tracker around",
-      "translatedTitle": "Google 推出 Pixel Tag 智慧追蹤器：結合藍牙 6.0 與時尚設計搶攻 Android 市場",
-      "summaryZh": "Google 終於推出自家首款智慧追蹤器 Pixel Tag，比 Apple 的 AirTag 晚了多年才問世。雖然功能並未颠覆市場，但它採用了最新的藍牙 6.0 Channel Sounding 技術，並具備精美外型與強大功能，是 Android 用戶尋找追蹤器配件的不錯新選擇。",
-      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
-      "publishedAt": "2026-12-28T12:00:00.000Z",
-      "score": 62,
+      "source": "MIT Technology Review",
+      "originalTitle": "Four predictions for cybersecurity in 2027",
+      "translatedTitle": "MIT科技評論：2027年資安領域的四大關鍵預測",
+      "summaryZh": "回顧2026年底，全球頻繁傳出系統當機、資料外洩及資安攻擊，連微軟、AWS、摩根大通與蘋果等科技巨頭與政府機關也無法倖免，其中更有不少災情是源自於修補AI發現的漏洞而倉促推出的軟體更新。針對這樣嚴峻的資安挑戰，《MIT Technology Review》特別提出2027年的四大資安趨勢預測，探討未來企業與組織如何因應日益複雜的網路威脅。",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "score": 93,
       "tags": [
-        "Google",
-        "Pixel Tag",
-        "Android",
-        "藍牙 6.0",
-        "智慧追蹤器"
+        "資安",
+        "人工智慧",
+        "網路攻擊",
+        "科技趨勢"
       ]
     },
     {
       "rank": 3,
       "source": "The Verge",
-      "originalTitle": "Springer Nature’s websites have been offline for days after a cyberattack",
-      "translatedTitle": "知名學術出版商 Springer Nature 遭網路攻擊，旗下網站已癱瘓數日",
-      "summaryZh": "知名學術出版商 Springer Nature 於 12 月 24 日偵測到網路攻擊後，旗下包含 Nature 與 BioMed Central 等網站已連續癱瘓三天。官方表示為進行資安事件調查已主動暫停部分系統，目前尚無證據顯示客戶資料外泄。這起斷線事故導致研究人員暫時無法線上查閱 Nature 的大量同行評審論文。業者目前尚未對外做出進一步回應。",
-      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-      "publishedAt": "2026-12-28T15:46:39.000Z",
-      "score": 54,
+      "originalTitle": "PlayStation has been training AI on your personal data for months",
+      "translatedTitle": "Sony 被爆悄悄利用 PlayStation 用戶個資訓練 AI 數月之久",
+      "summaryZh": "根據外媒 The Verge 報導，Sony 被發現利用自動收集的 PlayStation 用戶個人資料來訓練 AI 系統，且時間可能長達數月。雖然 Sony 直到最近才向玩家發送隱私權政策更新通知，但內容顯示該變更其實早已追溯生效。此舉引發外界對於遊戲玩家個資隱私的關注與討論。",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "publishedAt": "2026-12-29T13:57:14.000Z",
+      "score": 73,
       "tags": [
-        "資訊安全",
-        "網路攻擊",
-        "Springer Nature",
-        "學術研究"
+        "Sony",
+        "PlayStation",
+        "AI",
+        "個資隱私"
       ]
     },
     {
       "rank": 4,
-      "source": "Ars Technica",
-      "originalTitle": "Big scientific publisher down for five days due to cybersecurity incident",
-      "translatedTitle": "知名學術出版商遭資安攻擊 官網及系統已癱瘓長達五天",
-      "summaryZh": "一家大型科學與學術出版商因遭受資安事件攻擊，導致官方網站與相關服務全面停擺已進入第五天。目前該公司尚未對外說明具體受害細節，也沒有公佈系統恢復正常運作的確切時程，影響範圍與後續發展仍待觀察。",
-      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-      "publishedAt": "2026-12-28T15:13:05.000Z",
-      "score": 53,
+      "source": "The Verge",
+      "originalTitle": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "translatedTitle": "Meta AI 主管稱人類「很笨」，預言未來將邁入不需要工作的 AI 社會",
+      "summaryZh": "根據《紐約 Times》獲得的內部錄音顯示，Meta 的 AI 負責人 Alexandr Wang 在一場新創活動中直言，人類的能力終將被 AI 超越，甚至形容人類「很笨」，並認為未來 AI 建立企業的能力將優于人類。這番言論與 Meta 執行長祖克柏平時公開描繪的願景形成強烈對比。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "publishedAt": "2026-12-29T22:44:41.000Z",
+      "score": 64,
       "tags": [
-        "資安",
-        "網路攻擊",
-        "學術出版",
-        "資訊安全"
+        "Meta",
+        "人工智慧",
+        "AI",
+        "科技趨勢"
       ]
     },
     {
       "rank": 5,
-      "source": "Ars Technica",
-      "originalTitle": "2026 was the year that AI changed security forever",
-      "translatedTitle": "2026 年是人工智慧徹底翻轉資安防護關鍵的一年",
-      "summaryZh": "外媒 Ars Technica 回顧指出，2026 年是人工智慧徹底改變資安領域的重要轉折點。報導深入探討了 AI 在現代資安防禦機制中所扮演的角色，全面解析其中帶來的正面效益、潛在風險，以及市場上不可避免的行銷炒作現象。",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "publishedAt": "2026-12-28T13:00:38.000Z",
-      "score": 51,
+      "source": "The Verge",
+      "originalTitle": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "translatedTitle": "川普政府攻擊古巴軍事設施，恐危及關鍵液化天然氣海運航線",
+      "summaryZh": "美國總統川普日前對古巴軍事設施發動打擊，引發外界對重要石油與天然氣運輸航線安全性的擔憂。美國身為全球最大的液化天然氣（LNG）出口國，幾乎所有出口船隻皆從墨西哥灣出發並行經古巴附近海域。白宮雖將此次行動定位為維護西半球安全之舉，涵蓋佛羅里達海峽與尤卡坦海峽等佔全美 94% LNG 運輸的關鍵水道，但這也讓能源運輸成本與安全風險成為外界關注焦點。",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "publishedAt": "2026-12-29T23:24:45.000Z",
+      "score": 63,
       "tags": [
-        "AI",
-        "資安",
-        "資訊安全"
+        "美國政治",
+        "能源安全",
+        "液化天然氣",
+        "航運安全",
+        "川普政府"
       ]
     }
   ]
