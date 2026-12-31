@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T10:12:41+08:00",
+  "items": [
+    {
+      "rank": 1,
+      "source": "The Verge",
+      "originalTitle": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "translatedTitle": "Google Gemini AI 原始碼遭駭事件，傳美國聯邦調查局已介入調查",
+      "summaryZh": "美國聯邦調查局（FBI）傳出正著手調查 Google 遭網路攻擊事件。駭客先前成功竊取 Google 近期發布的兩款 Gemini AI 模型（Hydrogen 與 Carbon）的相關程式碼。知情人士指出，Google 正與 FBI 合作處理此案，但確切遭竊內容尚未獲得官方證實。社群平台上則有傳言揣測，此次攻擊可能涉及 AI 模型核心權重的外洩，引發科技界高度關注。",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "score": 68,
+      "tags": [
+        "Google",
+        "Gemini",
+        "FBI",
+        "資安",
+        "人工智慧"
+      ]
+    },
+    {
+      "rank": 2,
+      "source": "The Verge",
+      "originalTitle": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "translatedTitle": "NVIDIA 扶持的新興雲端服務商恐面臨危機，2027 年迎來劇烈變局",
+      "summaryZh": "近年來崛起的「新雲端」（Neoclouds）AI 算力租賃公司，高度依賴晶片大廠 NVIDIA 的資金與資源支持。NVIDIA 不僅投資了 CoreWeave、Lambda、Nebius 等多家業者，更身兼大客戶角色，甚至曾出手拯救 CoreWeave 的上市危機。然而，隨著產業生態轉變，這些受 NVIDIA 扶持的企業預期將在 2027 年面臨動盪與嚴峻挑戰。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "score": 68,
+      "tags": [
+        "NVIDIA",
+        "AI",
+        "CoreWeave",
+        "雲端運算",
+        "晶片"
+      ]
+    },
+    {
+      "rank": 3,
+      "source": "The Verge",
+      "originalTitle": "The year AI hacked it all",
+      "translatedTitle": "2026 年人工智慧安全大崩壞：AI 漏洞頻傳與資安危機的一年",
+      "summaryZh": "外媒回顧 2026 年為人工智慧安全災難頻傳的一年。從 4 月起，AI 資安漏洞與攻擊事件層出不窮，幾乎每週都有新狀況。其中 Anthropic 曾推出能找出各大作業系統與瀏覽器漏洞的模型，卻不幸外流落入未授權者手中，隨後更因國家安全疑慮遭到短暫下架。這顯示出隨著 AI 技術快速發展，資安防護與濫用防範已成為科技界亟待解決的重大考驗。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "score": 66,
+      "tags": [
+        "AI",
+        "Anthropic",
+        "資安",
+        "人工智慧"
+      ]
+    },
+    {
+      "rank": 4,
+      "source": "The Verge",
+      "originalTitle": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "translatedTitle": "Google 再砍 Pixel AI 功能！上市曾大力宣傳的 Camera Coach 將走入歷史",
+      "summaryZh": "Google 宣布將移除 Pixel 手機相機中的 AI 功能 Camera Coach。這項功能原先在 Pixel 10 推出時作為主打亮點之一，旨在協助使用者拍出更好的照片，預計於 2027 年 1 月 31 日透過更新自動從 Pixel 10 與 Pixel 11 裝置中移除。這是繼去年 9 月撤下 Daily Hub 之後，Google 第二個被下架的 Pixel 10 AI 上市主打功能，官方目前尚未說明具體移除原因。",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "publishedAt": "2026-12-30T11:00:48.000Z",
+      "score": 53,
+      "tags": [
+        "Google",
+        "Pixel",
+        "AI",
+        "智慧型手機"
+      ]
+    },
+    {
+      "rank": 5,
+      "source": "Hacker News",
+      "originalTitle": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "translatedTitle": "當 AI 模型偏好人類強烈拒绝的內容：探討開放式領域中的模型修正與偏見",
+      "summaryZh": "一份最新研究指出，大型語言模型在處理開放式任務時，有時會傾向選擇人類強烈拒絕或認為不妥的內容。這項發現凸顯出目前 AI 對齊技術在複雜情境下仍存在盲點，未來需更審慎評估模型在開放式領域中的輸出傾向，以避免產生非預期的風險。",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "publishedAt": "2026-12-30T22:34:47.000Z",
+      "score": 48,
+      "tags": [
+        "AI",
+        "大型語言模型",
+        "人工智慧安全",
+        "AI對齊"
+      ]
+    }
+  ]
+}
