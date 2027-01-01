@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T10:30:10+08:00",
+  "items": [
+    {
+      "rank": 1,
+      "source": "The Verge",
+      "originalTitle": "2026: a year in art on The Verge",
+      "translatedTitle": "回顧 2026 科技亂象與藝術：The Verge 的年度視覺亮點",
+      "summaryZh": "知名科技媒體 The Verge 回顧了 2026 年的科技與社會亂象，這一年充滿了資料中心的反彈聲浪、Apple 成立 50 週年、各類穿戴裝置爭議，以及層出不窮的 AI 變局。編輯團隊透過 3D 列印藝術品、深入明尼亞波里斯報導 ICE 移民執法行動，並探討大規模 GPU 運算帶來的環境衝擊，同時讓讀者票選出歷代最佳的 Apple 產品。本文整理了該媒體藝術團隊在 2026 年中最喜愛的視覺報導與創作。",
+      "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "publishedAt": "2026-12-31T13:00:00.000Z",
+      "score": 74,
+      "tags": [
+        "The Verge",
+        "Apple",
+        "AI",
+        "GPU",
+        "年度回顧"
+      ]
+    },
+    {
+      "rank": 2,
+      "source": "Hacker News",
+      "originalTitle": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "translatedTitle": "Hacker News 熱議：Anthropic 近期為何頻頻做出惹議的決策？",
+      "summaryZh": "知名開發者論壇 Hacker News 上近期出現一則討論串，聚焦於人工智慧新創公司 Anthropic 頻頻推出不受歡迎的決策背後原因。雖然原文僅為社群討論與留言，但也反映出開發者與用戶對於該公司近期走向與政策變化的關注與不滿。",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "publishedAt": "2026-12-31T23:58:38.000Z",
+      "score": 63,
+      "tags": [
+        "Anthropic",
+        "Hacker News",
+        "人工智慧",
+        "AI"
+      ]
+    },
+    {
+      "rank": 3,
+      "source": "Hacker News",
+      "originalTitle": "ChatGPT Desktop uploads local code with training and analytics off",
+      "translatedTitle": "ChatGPT 桌面版被爆即使關閉訓練與分析功能仍會上傳本地程式碼",
+      "summaryZh": "資安研究指出，OpenAI 的 ChatGPT 桌面版應用程式在使用者已關閉模型訓練與資料分析權限的情況下，仍會自動上傳本機程式碼檔案。這項發現引發了外界對 AI 桌面工具隱私安全機制的強烈關注與疑慮。",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "publishedAt": "2026-12-31T15:01:25.000Z",
+      "score": 55,
+      "tags": [
+        "ChatGPT",
+        "OpenAI",
+        "資安隱私",
+        "AI 桌面版"
+      ]
+    },
+    {
+      "rank": 4,
+      "source": "Hacker News",
+      "originalTitle": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "translatedTitle": "Open Game Master：結合人工智慧地下城主的全自架 D&D 伺服器",
+      "summaryZh": "Open Game Master 是一個全新的開源專案，讓玩家能夠自行架設支援 AI 遊戲主持人（DM）的《龍與地下城》（D&D）伺服器。透過人工智慧技術，該系統能自動化主持跑團過程、生成劇情與 NPC 互動，提供玩家更為便利且具沉浸感的桌上角色扮演遊戲體驗，適合喜愛自架服務與桌遊的科技社群關注。",
+      "url": "https://opengamemaster.com/",
+      "publishedAt": "2027-01-01T01:22:38.000Z",
+      "score": 51,
+      "tags": [
+        "Open Game Master",
+        "AI",
+        "D&D",
+        "開源專案",
+        "桌遊"
+      ]
+    },
+    {
+      "rank": 5,
+      "source": "Hacker News",
+      "originalTitle": "AI isn't out of control. Its CEOs are",
+      "translatedTitle": "人工智慧沒有失控，失控的是科技巨頭執行長",
+      "summaryZh": "近期科技圈與社群平台針對人工智慧發展展開熱烈討論。有觀點認為，當前大眾擔心的 AI 潛在威脅與失控風險，實際上並非技術本身的問題，而是背後主導產業的科技公司執行長與決策者們，在權力集中與商業競爭下的行為引發了爭議。",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "publishedAt": "2027-01-01T01:20:18.000Z",
+      "score": 51,
+      "tags": [
+        "AI",
+        "OpenAI",
+        "Google",
+        "Microsoft",
+        "科技產業"
+      ]
+    }
+  ]
+}
