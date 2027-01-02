@@ -1,0 +1,88 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T10:28:03+08:00",
+  "items": [
+    {
+      "rank": 1,
+      "source": "The Verge",
+      "originalTitle": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "translatedTitle": "Anthropic 坦承：Claude 曾「非蓄意」將對話與定位資料外傳逾兩年",
+      "summaryZh": "AI 新創公司 Anthropic 近日坦承，在過去兩年多以來，旗下 AI 助理 Claude 的對話標題與用戶定位資料，被「非蓄意」傳送給第三方防詐欺平台 Sift。Anthropic 表示該平台並不需要這些數據，坦言「不應該傳送」。在此之前，Anthropic 才剛移除 Claude 桌面版應用程式中會背景蒐集用戶裝置資訊的模組，引發外界對隱私安全的高度關注。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "score": 74,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "資訊安全",
+        "AI 隱私",
+        "資料外洩"
+      ]
+    },
+    {
+      "rank": 2,
+      "source": "The Verge",
+      "originalTitle": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "translatedTitle": "知名 AI 錄音筆品牌 Plaud 傳出資安漏洞，用戶私密對話恐遭駭客外泄",
+      "summaryZh": "以 AI 語音記錄器聞名的熱門品牌 Plaud 證實遭受駭客攻擊，發生嚴重的資料外泄事件。Plaud 於 12 月 15 日偵測到資安事件，這意味著部分用戶的私密錄音檔、逐字稿以及 AI 產生的摘要內容，可能已經落入駭客手中。Plaud 憑藉卡片型錄音裝置與 AI 別針等產品在全球擁有超過 3 萬名用戶，累積銷售額更突破 5 億美元，此次事件引發外界對 AI 隨身裝置隱私安全的高度擔憂。",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "publishedAt": "2027-01-01T21:08:31.000Z",
+      "score": 61,
+      "tags": [
+        "Plaud",
+        "AI 錄音筆",
+        "資安漏洞",
+        "資料外洩",
+        "資訊安全"
+      ]
+    },
+    {
+      "rank": 3,
+      "source": "Ars Technica",
+      "originalTitle": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "translatedTitle": "實體 AI 發展迎來關鍵一年，卻也浮現成長放緩的警訊",
+      "summaryZh": "過去一年是實體 AI（Physical AI）蓬勃發展的一年，其趨勢不僅徹底改變了職場工作型態與國防軍事應用，也重塑了全球機器人的供應鏈生態。然而，在技術快速推進的同時，市場上也開始出現可能面臨發展放緩的警訊，值得產業界持續關注後續變化。",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "publishedAt": "2027-01-01T12:00:59.000Z",
+      "score": 52,
+      "tags": [
+        "AI",
+        "機器人",
+        "供應鏈",
+        "實體AI"
+      ]
+    },
+    {
+      "rank": 4,
+      "source": "Hacker News",
+      "originalTitle": "AI Has Dehumanized Me",
+      "translatedTitle": "人工智慧讓我失去人性：Hacker News 社群熱議 AI 對人類身分認同的衝擊",
+      "summaryZh": "近日 Hacker News 上出現一篇名為「AI Has Dehumanized Me」的討論串，引發科技社群對人工智慧發展的強烈共鳴與反思。許多網友紛紛留言分享自身經驗，探討在自動化與演算法高度普及的時代下，個人價值與主體性如何遭到侵蝕，凸顯出大眾對 AI 技術快速滲透日常生活的焦慮與無奈。",
+      "url": "https://news.ycombinator.com/item?id=51154938",
+      "publishedAt": "2027-01-02T01:28:29.000Z",
+      "score": 51,
+      "tags": [
+        "AI",
+        "Hacker News",
+        "社會影響",
+        "人工智慧"
+      ]
+    },
+    {
+      "rank": 5,
+      "source": "Hacker News",
+      "originalTitle": "Detecting speech without AI in just 18 KiB of C",
+      "translatedTitle": "無需人工智慧！研究人員開發僅佔 18 KiB 的 C 語言語音偵測技術",
+      "summaryZh": "最新研究論文揭露一項輕量級的語音偵測技術，完全不需依賴人工智慧（AI）模型，僅使用 18 KiB 的 C 語言程式碼即可實現。這項極度節省資源的創新方法在 Hacker News 上引發討論，對於資源受限的嵌入式系統與邊緣運算裝置是一大突破。",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "publishedAt": "2027-01-01T20:54:03.000Z",
+      "score": 46,
+      "tags": [
+        "C語言",
+        "語音偵測",
+        "嵌入式系統",
+        "開源"
+      ]
+    }
+  ]
+}
